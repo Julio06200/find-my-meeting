@@ -1,188 +1,7 @@
 {
- "updated_at": "2026-12-02T07:06:45+00:00",
+ "updated_at": "2026-12-03T07:18:27+00:00",
  "note": "Sources : sites de campagne, agendas des partis et presse. Vérifiez toujours auprès de l'organisateur.",
  "meetings": [
-  {
-   "candidate_id": "arthaud",
-   "title": "Réunion publique à Bordeaux",
-   "type": "reunion",
-   "date": "2026-12-02",
-   "time": "13:30",
-   "city": "Bordeaux",
-   "venue": "Sciences Po Bordeaux, amphithéâtre Montesquieu",
-   "address": "11 allée Ausone, 33600 Pessac",
-   "speakers": [
-    "Nathalie Arthaud"
-   ],
-   "with_candidate": true,
-   "access": "public",
-   "url": "https://www.lutte-ouvriere.org/portail/agenda/bordeaux-209851.html",
-   "source": "lutte-ouvriere.org",
-   "status": "confirme",
-   "status_note": null,
-   "source_kind": "officiel",
-   "lat": 44.85194,
-   "lon": -0.58788,
-   "postcode": "33000",
-   "department": "Gironde",
-   "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
-   "first_seen": "2026-11-21T11:04:19+00:00",
-   "changes": [],
-   "id": "arthaud-2026-12-02-pessac-1330"
-  },
-  {
-   "candidate_id": "melenchon",
-   "title": "Réunion publique avec Murielle Lepvraud, Manuel Bompard et Manon Aubry",
-   "type": "reunion",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "city": "Saint-Brieuc",
-   "venue": "Salle de Robien",
-   "address": null,
-   "speakers": [
-    "Murielle Lepvraud",
-    "Manuel Bompard",
-    "Manon Aubry"
-   ],
-   "with_candidate": false,
-   "access": "public",
-   "url": "https://melenchon2027.fr/evenement/campagne/reunion-publique-soutien-a-la-candidature-de-jean-luc-melenchon/",
-   "source": "melenchon2027.fr",
-   "source_kind": "officiel",
-   "status": "confirme",
-   "lat": 48.50824,
-   "lon": -2.76607,
-   "postcode": "22000",
-   "department": "Côtes-d'Armor",
-   "region": "Bretagne",
-   "verified_at": "2026-12-02T07:04:41+00:00",
-   "first_seen": "2026-11-17T05:50:55+00:00",
-   "changes": [],
-   "id": "melenchon-2026-12-02-saint-brieuc-1900"
-  },
-  {
-   "candidate_id": "arthaud",
-   "title": "Réunion publique à Périgueux",
-   "type": "reunion",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "city": "Périgueux",
-   "venue": "Salle Montaigne - L'Odyssée",
-   "address": "Esplanade Badinter, Périgueux",
-   "speakers": [
-    "Nathalie Arthaud"
-   ],
-   "with_candidate": true,
-   "access": "public",
-   "url": "https://www.lutte-ouvriere.org/portail/agenda/perigueux-209849.html",
-   "source": "lutte-ouvriere.org",
-   "status": "confirme",
-   "status_note": null,
-   "source_kind": "officiel",
-   "lat": 45.19307,
-   "lon": 0.7113,
-   "postcode": "24000",
-   "department": "Dordogne",
-   "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
-   "first_seen": "2026-11-21T11:04:19+00:00",
-   "changes": [],
-   "id": "arthaud-2026-12-02-perigueux-1900"
-  },
-  {
-   "candidate_id": "lisnard",
-   "title": "Réunion Publique Nouvelle Énergie Ain : Châtillon-sur-Chalaronne",
-   "type": "reunion",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "city": "Châtillon-sur-Chalaronne",
-   "venue": "Salle Montpensier",
-   "address": "83 avenue Clément Désormes, Châtillon-sur-Chalaronne",
-   "speakers": [
-    "Clotilde Fournier",
-    "Vincent Scattolin",
-    "Justine Roche"
-   ],
-   "with_candidate": false,
-   "access": "public",
-   "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-nouvelle-energie-ain-chatillon-sur-chalaronne/",
-   "source": "unenouvelleenergie.fr",
-   "status": "confirme",
-   "status_note": null,
-   "source_kind": "officiel",
-   "lat": 46.12837,
-   "lon": 4.95847,
-   "postcode": "01400",
-   "department": "Ain",
-   "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
-   "first_seen": "2026-11-22T13:45:56+00:00",
-   "changes": [],
-   "id": "lisnard-2026-12-02-chatillon-sur-chalaronne-1900"
-  },
-  {
-   "candidate_id": "lisnard",
-   "title": "Réunion Publique Nouvelle Énergie Doubs : Pontarlier",
-   "type": "reunion",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "city": "Pontarlier",
-   "venue": "Klab",
-   "address": "14 rue Gustave Eiffel, Pontarlier",
-   "speakers": [
-    "Sébastien Populaire",
-    "Mario Barravecchia"
-   ],
-   "with_candidate": false,
-   "access": "public",
-   "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-nouvelle-energie-doubs-pontarlier/",
-   "source": "unenouvelleenergie.fr",
-   "status": "confirme",
-   "status_note": null,
-   "source_kind": "officiel",
-   "lat": 46.90749,
-   "lon": 6.37495,
-   "postcode": "25300",
-   "department": "Doubs",
-   "region": "Bourgogne-Franche-Comté",
-   "verified_at": "2026-12-02T07:04:41+00:00",
-   "first_seen": "2026-11-23T08:06:05+00:00",
-   "changes": [],
-   "id": "lisnard-2026-12-02-pontarlier-1900"
-  },
-  {
-   "candidate_id": "lisnard",
-   "title": "Tour de la Gagne - Marne : Reims",
-   "type": "reunion",
-   "date": "2026-12-02",
-   "time": "19:00",
-   "city": "Reims",
-   "venue": "Hôtel de la Paix",
-   "address": "9 rue Buirette, 51000 Reims",
-   "speakers": [
-    "Romain Bonhomme",
-    "Thomas Gibelin",
-    "Jean-Marc Beguin",
-    "Xavier Melki"
-   ],
-   "with_candidate": false,
-   "access": "public",
-   "url": "https://www.unenouvelleenergie.fr/event/tour-de-la-gagne-marne-reims/",
-   "source": "unenouvelleenergie.fr",
-   "status": "confirme",
-   "status_note": null,
-   "source_kind": "officiel",
-   "lat": 49.25095,
-   "lon": 4.0556,
-   "postcode": "51100",
-   "department": "Marne",
-   "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
-   "first_seen": "2026-11-23T08:06:05+00:00",
-   "changes": [],
-   "id": "lisnard-2026-12-02-reims-1900"
-  },
   {
    "candidate_id": "arthaud",
    "title": "Réunion publique à Angoulême",
@@ -207,7 +26,7 @@
    "postcode": "16000",
    "department": "Charente",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "arthaud-2026-12-03-angouleme-1800"
@@ -265,7 +84,7 @@
    "postcode": "20000",
    "department": "Corse-du-Sud",
    "region": "Corse",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "philippe-2026-12-03-ajaccio-1800"
@@ -295,7 +114,7 @@
    "postcode": "73210",
    "department": "Savoie",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "lisnard-2026-12-03-landry-1900"
@@ -322,7 +141,7 @@
    "postcode": "74330",
    "department": "Haute-Savoie",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "lisnard-2026-12-03-poisy-2000"
@@ -352,7 +171,7 @@
    "postcode": "29800",
    "department": "Finistère",
    "region": "Bretagne",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "lisnard-2026-12-03-landerneau-2030"
@@ -382,7 +201,7 @@
    "postcode": "35740",
    "department": "Ille-et-Vilaine",
    "region": "Bretagne",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T08:06:05+00:00",
    "changes": [],
    "id": "lisnard-2026-12-04-pace-1830"
@@ -415,7 +234,7 @@
    "first_seen": "2026-11-12T13:02:27+00:00",
    "source_kind": "officiel",
    "status": "confirme",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "changes": []
   },
   {
@@ -444,7 +263,7 @@
    "postcode": "34200",
    "department": "Hérault",
    "region": "Occitanie",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "lisnard-2026-12-04-sete-1900"
@@ -471,7 +290,7 @@
    "postcode": "67250",
    "department": "Bas-Rhin",
    "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-22T13:45:56+00:00",
    "changes": [],
    "id": "lisnard-2026-12-04-soultz-sous-forets-1900"
@@ -503,7 +322,7 @@
    "postcode": "06000",
    "department": "Alpes-Maritimes",
    "region": "Provence-Alpes-Côte d'Azur",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T08:06:05+00:00",
    "changes": [],
    "id": "lisnard-2026-12-04-nice-1900"
@@ -534,7 +353,7 @@
    "postcode": "92000",
    "department": "Hauts-de-Seine",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "melenchon-2026-12-04-nanterre-1900"
@@ -561,7 +380,7 @@
    "postcode": "63140",
    "department": "Puy-de-Dôme",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-26T05:51:09+00:00",
    "changes": [],
    "id": "lisnard-2026-12-04-chatel-guyon-1900"
@@ -590,7 +409,7 @@
    "postcode": "30120",
    "department": "Gard",
    "region": "Occitanie",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "lisnard-2026-12-05-le-vigan-0930"
@@ -617,7 +436,7 @@
    "postcode": "76600",
    "department": "Seine-Maritime",
    "region": "Normandie",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-24T05:51:34+00:00",
    "changes": [],
    "id": "lisnard-2026-12-05-le-havre-0930"
@@ -644,7 +463,7 @@
    "postcode": "67700",
    "department": "Bas-Rhin",
    "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-22T13:45:56+00:00",
    "changes": [],
    "id": "lisnard-2026-12-05-saverne-1030"
@@ -671,7 +490,7 @@
    "postcode": "37400",
    "department": "Indre-et-Loire",
    "region": "Centre-Val de Loire",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-27T05:54:11+00:00",
    "changes": [],
    "id": "lisnard-2026-12-05-amboise-1430"
@@ -701,7 +520,7 @@
    "first_seen": "2026-11-12T13:02:27+00:00",
    "source_kind": "officiel",
    "status": "confirme",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "changes": []
   },
   {
@@ -728,7 +547,7 @@
    "id": "glucksmann-2026-12-06-paris-1430",
    "first_seen": "2026-11-12T13:46:50+00:00",
    "changes": [],
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "source_kind": "officiel",
    "status": "confirme"
   },
@@ -767,7 +586,7 @@
    "date": "2026-12-07",
    "time": "18:30",
    "city": "Moulins",
-   "venue": "Ibis Style Moulins Centre",
+   "venue": "Amphithéâtre de la Salle des fêtes",
    "address": null,
    "speakers": [],
    "with_candidate": false,
@@ -783,9 +602,16 @@
    "postcode": "03000",
    "department": "Allier",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-12-02T07:04:41+00:00",
-   "changes": [],
+   "changes": [
+    {
+     "at": "2026-12-03",
+     "field": "venue",
+     "old": "Ibis Style Moulins Centre",
+     "new": "Amphithéâtre de la Salle des fêtes"
+    }
+   ],
    "id": "lisnard-2026-12-07-moulins-1830"
   },
   {
@@ -812,7 +638,7 @@
    "postcode": "07000",
    "department": "Ardèche",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-20T05:53:20+00:00",
    "changes": [
     {
@@ -850,7 +676,7 @@
    "postcode": "77400",
    "department": "Seine-et-Marne",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-20T13:32:54+00:00",
    "changes": [],
    "id": "melenchon-2026-12-07-lagny-sur-marne-1900"
@@ -884,6 +710,33 @@
   },
   {
    "candidate_id": "lisnard",
+   "title": "Tour de la Gagne",
+   "date": "2026-12-07",
+   "time": "19:00",
+   "city": "Amiens",
+   "venue": "Espace Dewailly",
+   "address": null,
+   "speakers": [],
+   "with_candidate": false,
+   "type": "reunion",
+   "access": "public",
+   "url": "https://www.unenouvelleenergie.fr/event/tour-de-la-gagne-amiens-2026-12-07/",
+   "source": "unenouvelleenergie.fr",
+   "source_kind": "officiel",
+   "status": "confirme",
+   "status_note": null,
+   "lat": 49.90304,
+   "lon": 2.29261,
+   "postcode": "80000",
+   "department": "Somme",
+   "region": "Hauts-de-France",
+   "verified_at": "2026-12-03T07:16:29+00:00",
+   "first_seen": "2026-12-03T07:16:29+00:00",
+   "changes": [],
+   "id": "lisnard-2026-12-07-amiens-1900"
+  },
+  {
+   "candidate_id": "lisnard",
    "title": "Réunion Publique Nouvelle Énergie Manche : Agneaux",
    "date": "2026-12-08",
    "time": "18:00",
@@ -904,7 +757,7 @@
    "postcode": "50180",
    "department": "Manche",
    "region": "Normandie",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [
     {
@@ -938,7 +791,7 @@
    "postcode": "84000",
    "department": "Vaucluse",
    "region": "Provence-Alpes-Côte d'Azur",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-27T05:54:11+00:00",
    "changes": [],
    "id": "lisnard-2026-12-08-avignon-1800"
@@ -967,7 +820,7 @@
    "id": "arthaud-2026-12-08-chambery-1830",
    "first_seen": "2026-11-12T13:46:50+00:00",
    "changes": [],
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "source_kind": "officiel",
    "status": "confirme"
   },
@@ -997,7 +850,7 @@
    "postcode": "78600",
    "department": "Yvelines",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "lisnard-2026-12-08-maisons-laffitte-1900"
@@ -1024,7 +877,7 @@
    "postcode": "77390",
    "department": "Seine-et-Marne",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-29T05:48:54+00:00",
    "changes": [],
    "id": "lisnard-2026-12-08-yebles-1930"
@@ -1053,7 +906,7 @@
    "postcode": "69001",
    "department": "Rhône",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "arthaud-2026-12-09-lyon-1430"
@@ -1082,7 +935,7 @@
    "id": "arthaud-2026-12-09-annonay-1800",
    "first_seen": "2026-11-12T13:46:50+00:00",
    "changes": [],
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "source_kind": "officiel",
    "status": "confirme"
   },
@@ -1108,7 +961,7 @@
    "postcode": "12000",
    "department": "Aveyron",
    "region": "Occitanie",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-27T05:54:11+00:00",
    "changes": [],
    "id": "lisnard-2026-12-09-onet-le-chateau-1830"
@@ -1137,7 +990,7 @@
    "postcode": "87000",
    "department": "Haute-Vienne",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "arthaud-2026-12-09-limoges-1900"
@@ -1168,7 +1021,7 @@
    "postcode": "73230",
    "department": "Savoie",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "lisnard-2026-12-09-saint-alban-leysse-1900"
@@ -1195,7 +1048,7 @@
    "postcode": "49100",
    "department": "Maine-et-Loire",
    "region": "Pays de la Loire",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T08:06:05+00:00",
    "changes": [],
    "id": "arthaud-2026-12-09-angers-1900"
@@ -1222,7 +1075,7 @@
    "postcode": "64000",
    "department": "Pyrénées-Atlantiques",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-26T05:51:09+00:00",
    "changes": [],
    "id": "lisnard-2026-12-09-pau-1900"
@@ -1251,7 +1104,7 @@
    "postcode": "56600",
    "department": "Morbihan",
    "region": "Bretagne",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T05:55:18+00:00",
    "changes": [],
    "id": "melenchon-2026-12-09-lanester-2030"
@@ -1280,7 +1133,7 @@
    "postcode": "26000",
    "department": "Drôme",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "arthaud-2026-12-10-valence-1800"
@@ -1310,7 +1163,7 @@
    "postcode": "40160",
    "department": "Landes",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "lisnard-2026-12-10-parentis-en-born-1900"
@@ -1342,7 +1195,7 @@
    "postcode": "87200",
    "department": "Haute-Vienne",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "melenchon-2026-12-10-saint-junien-1900"
@@ -1374,10 +1227,39 @@
    "postcode": "93270",
    "department": "Seine-Saint-Denis",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-30T06:00:25+00:00",
    "changes": [],
    "id": "melenchon-2026-12-10-sevran-1900"
+  },
+  {
+   "candidate_id": "melenchon",
+   "title": "Conférence \"Le Moment Politique\" avec Jean-Luc Mélenchon",
+   "date": "2026-12-10",
+   "time": "19:00",
+   "city": "Paris",
+   "venue": null,
+   "address": null,
+   "speakers": [
+    "Jean-Luc Mélenchon"
+   ],
+   "with_candidate": true,
+   "type": "rencontre",
+   "access": "public",
+   "url": "https://melenchon2027.fr/evenement/campagne/conference-le-moment-politique-avec-jean-luc-melenchon-3/",
+   "source": "melenchon2027.fr",
+   "source_kind": "officiel",
+   "status": "confirme",
+   "status_note": null,
+   "lat": 48.859,
+   "lon": 2.347,
+   "postcode": "75001",
+   "department": "Paris",
+   "region": "Île-de-France",
+   "verified_at": "2026-12-03T07:16:29+00:00",
+   "first_seen": "2026-12-03T07:16:29+00:00",
+   "changes": [],
+   "id": "melenchon-2026-12-10-paris-1900"
   },
   {
    "candidate_id": "lisnard",
@@ -1401,7 +1283,7 @@
    "postcode": "75001",
    "department": "Paris",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-27T05:54:11+00:00",
    "changes": [],
    "id": "lisnard-2026-12-10-paris-1930"
@@ -1428,7 +1310,7 @@
    "postcode": "92800",
    "department": "Hauts-de-Seine",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-12-01T07:04:50+00:00",
    "changes": [],
    "id": "lisnard-2026-12-10-puteaux-1930"
@@ -1459,7 +1341,7 @@
    "postcode": "95000",
    "department": "Val-d'Oise",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T08:06:05+00:00",
    "changes": [],
    "id": "lisnard-2026-12-10-pontoise-2000"
@@ -1486,7 +1368,7 @@
    "postcode": "08300",
    "department": "Ardennes",
    "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-27T05:54:11+00:00",
    "changes": [],
    "id": "lisnard-2026-12-10-acy-romance-2000"
@@ -1513,7 +1395,7 @@
    "postcode": "74160",
    "department": "Haute-Savoie",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-12-02T07:04:41+00:00",
    "changes": [],
    "id": "lisnard-2026-12-10-saint-julien-en-genevois-2000"
@@ -1571,7 +1453,7 @@
    "postcode": "01000",
    "department": "Ain",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "arthaud-2026-12-11-bourg-en-bresse-1800"
@@ -1598,7 +1480,7 @@
    "postcode": "31000",
    "department": "Haute-Garonne",
    "region": "Occitanie",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-30T06:00:25+00:00",
    "changes": [],
    "id": "arthaud-2026-12-11-toulouse-1800"
@@ -1625,7 +1507,7 @@
    "postcode": "67170",
    "department": "Bas-Rhin",
    "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-22T13:45:56+00:00",
    "changes": [],
    "id": "lisnard-2026-12-11-brumath-1900"
@@ -1656,7 +1538,7 @@
    "postcode": "21120",
    "department": "Côte-d'Or",
    "region": "Bourgogne-Franche-Comté",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T08:06:05+00:00",
    "changes": [],
    "id": "lisnard-2026-12-11-marcilly-sur-tille-1900"
@@ -1693,7 +1575,7 @@
   },
   {
    "candidate_id": "melenchon",
-   "title": "Réunion Publique avec Antoine Léaument, Farida Amrani, Bérenger Cernon et Claire Lejeune",
+   "title": "Réunion publique avec Antoine Léaument, Farida Amrani, Bérenger Cernon et Claire Lejeune",
    "date": "2026-12-11",
    "time": "19:00",
    "city": "Fleury-Mérogis",
@@ -1718,7 +1600,7 @@
    "postcode": "91700",
    "department": "Essonne",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "melenchon-2026-12-11-fleury-merogis-1900"
@@ -1745,7 +1627,7 @@
    "postcode": "82000",
    "department": "Tarn-et-Garonne",
    "region": "Occitanie",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-28T05:49:49+00:00",
    "changes": [],
    "id": "lisnard-2026-12-11-montauban-1900"
@@ -1772,7 +1654,7 @@
    "postcode": "60290",
    "department": "Oise",
    "region": "Hauts-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-29T05:48:54+00:00",
    "changes": [],
    "id": "lisnard-2026-12-11-laigneville-1900"
@@ -1799,7 +1681,7 @@
    "postcode": "06130",
    "department": "Alpes-Maritimes",
    "region": "Provence-Alpes-Côte d'Azur",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-30T06:00:25+00:00",
    "changes": [],
    "id": "lisnard-2026-12-11-grasse-1900"
@@ -1828,10 +1710,39 @@
    "postcode": "91160",
    "department": "Essonne",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-30T06:00:25+00:00",
    "changes": [],
    "id": "lisnard-2026-12-11-ballainvilliers-1930"
+  },
+  {
+   "candidate_id": "philippe",
+   "title": "Réunion publique avec Édouard Philippe à Château-Gontier",
+   "date": "2026-12-12",
+   "time": "11:00",
+   "city": "Château-Gontier",
+   "venue": "Espace Jacques Brel",
+   "address": null,
+   "speakers": [
+    "Édouard Philippe"
+   ],
+   "with_candidate": true,
+   "type": "reunion",
+   "access": "public",
+   "url": "https://action.edouardphilippe.fr/online-form/19b7afce-reunion-publique-ep-chateau-gontier",
+   "source": "edouardphilippe.fr",
+   "source_kind": "officiel",
+   "status": "confirme",
+   "status_note": null,
+   "lat": 47.81996,
+   "lon": -0.69432,
+   "postcode": "53200",
+   "department": "Mayenne",
+   "region": "Pays de la Loire",
+   "verified_at": "2026-12-03T07:16:29+00:00",
+   "first_seen": "2026-12-03T07:16:29+00:00",
+   "changes": [],
+   "id": "philippe-2026-12-12-chateau-gontier-1100"
   },
   {
    "candidate_id": "philippe",
@@ -1857,7 +1768,7 @@
    "postcode": "35510",
    "department": "Ille-et-Vilaine",
    "region": "Bretagne",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-22T13:45:56+00:00",
    "changes": [
     {
@@ -1891,10 +1802,37 @@
    "postcode": "77000",
    "department": "Seine-et-Marne",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-27T05:54:11+00:00",
    "changes": [],
    "id": "arthaud-2026-12-12-melun-1630"
+  },
+  {
+   "candidate_id": "lisnard",
+   "title": "Retransmission du Meeting de Lyon",
+   "date": "2026-12-13",
+   "time": "14:15",
+   "city": "Les Sables d'Olonne",
+   "venue": "Salle de la Licorne au Havre d'Olonne",
+   "address": null,
+   "speakers": [],
+   "with_candidate": false,
+   "type": "meeting",
+   "access": "public",
+   "url": "https://www.unenouvelleenergie.fr/event/retransmission-du-meeting-de-lyon-les-sables-dolonne-2026-12-13/",
+   "source": "unenouvelleenergie.fr",
+   "source_kind": "officiel",
+   "status": "confirme",
+   "status_note": null,
+   "lat": 46.52436,
+   "lon": -1.76585,
+   "postcode": "85100",
+   "department": "Vendée",
+   "region": "Pays de la Loire",
+   "verified_at": "2026-12-03T07:16:29+00:00",
+   "first_seen": "2026-12-03T07:16:29+00:00",
+   "changes": [],
+   "id": "lisnard-2026-12-13-les-sables-d-olonne-1415"
   },
   {
    "candidate_id": "lisnard",
@@ -1927,10 +1865,37 @@
      "new": "Eurexpo Lyon"
     }
    ],
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "source_kind": "officiel",
    "status": "confirme",
    "status_note": "Lieu et horaire confirmés par la billetterie officielle ; entrée gratuite sur inscription, mais les inscriptions sont annoncées comme closes."
+  },
+  {
+   "candidate_id": "lisnard",
+   "title": "Retransmission du meeting de Lyon",
+   "date": "2026-12-13",
+   "time": "15:00",
+   "city": "Nimes",
+   "venue": null,
+   "address": null,
+   "speakers": [],
+   "with_candidate": false,
+   "type": "meeting",
+   "access": "public",
+   "url": "https://www.unenouvelleenergie.fr/event/retransmission-du-meeting-de-lyon-nimes-2026-12-13/",
+   "source": "unenouvelleenergie.fr",
+   "source_kind": "officiel",
+   "status": "confirme",
+   "status_note": null,
+   "lat": 43.81465,
+   "lon": 4.35629,
+   "postcode": "30000",
+   "department": "Gard",
+   "region": "Occitanie",
+   "verified_at": "2026-12-03T07:16:29+00:00",
+   "first_seen": "2026-12-03T07:16:29+00:00",
+   "changes": [],
+   "id": "lisnard-2026-12-13-nimes-1500"
   },
   {
    "candidate_id": "melenchon",
@@ -1956,7 +1921,7 @@
    "postcode": "97231",
    "department": "Martinique",
    "region": "Martinique",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-12-01T07:04:50+00:00",
    "changes": [],
    "id": "melenchon-2026-12-13-le-robert-1700"
@@ -1983,10 +1948,39 @@
    "postcode": "45650",
    "department": "Loiret",
    "region": "Centre-Val de Loire",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "lisnard-2026-12-14-saint-jean-le-blanc-1830"
+  },
+  {
+   "candidate_id": "lisnard",
+   "title": "Réunion publique \"Tous avec David Lisnard\" - NE Paris 16ème",
+   "date": "2026-12-14",
+   "time": "19:00",
+   "city": "Paris",
+   "venue": "Le M. Musée du Vin",
+   "address": null,
+   "speakers": [
+    "David Lisnard"
+   ],
+   "with_candidate": true,
+   "type": "reunion",
+   "access": "public",
+   "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-tous-avec-david-lisnard-paris-2026-12-14/",
+   "source": "unenouvelleenergie.fr",
+   "source_kind": "officiel",
+   "status": "confirme",
+   "status_note": null,
+   "lat": 48.859,
+   "lon": 2.347,
+   "postcode": "75001",
+   "department": "Paris",
+   "region": "Île-de-France",
+   "verified_at": "2026-12-03T07:16:29+00:00",
+   "first_seen": "2026-12-03T07:16:29+00:00",
+   "changes": [],
+   "id": "lisnard-2026-12-14-paris-1900"
   },
   {
    "candidate_id": "lisnard",
@@ -2010,7 +2004,7 @@
    "postcode": "74210",
    "department": "Haute-Savoie",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-12-02T07:04:41+00:00",
    "changes": [],
    "id": "lisnard-2026-12-14-faverges-seythenex-2000"
@@ -2070,7 +2064,7 @@
    "postcode": "59000",
    "department": "Nord",
    "region": "Hauts-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T05:46:51+00:00",
    "changes": [],
    "id": "melenchon-2026-12-15-lille-1830"
@@ -2100,7 +2094,7 @@
    "postcode": "10100",
    "department": "Aube",
    "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "lisnard-2026-12-15-saint-loup-de-buffigny-1830"
@@ -2129,7 +2123,7 @@
    "postcode": "29000",
    "department": "Finistère",
    "region": "Bretagne",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-17T08:07:53+00:00",
    "changes": [],
    "id": "arthaud-2026-12-15-quimper-1900"
@@ -2156,7 +2150,7 @@
    "postcode": "74950",
    "department": "Haute-Savoie",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-12-02T07:04:41+00:00",
    "changes": [],
    "id": "lisnard-2026-12-15-scionzier-2000"
@@ -2185,14 +2179,14 @@
    "postcode": "40100",
    "department": "Landes",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-22T13:45:56+00:00",
    "changes": [],
    "id": "philippe-2026-12-15-dax"
   },
   {
    "candidate_id": "arthaud",
-   "title": "Salle de la Médaile à SAINT-PIERRE-DES-CORPS",
+   "title": "Salle de la Médaille à SAINT-PIERRE-DES-CORPS",
    "date": "2026-12-16",
    "time": "18:30",
    "city": "Saint-Pierre-des-Corps",
@@ -2212,7 +2206,7 @@
    "postcode": "37700",
    "department": "Indre-et-Loire",
    "region": "Centre-Val de Loire",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-12-01T07:04:50+00:00",
    "changes": [],
    "id": "arthaud-2026-12-16-saint-pierre-des-corps-1830"
@@ -2241,7 +2235,7 @@
    "postcode": "56600",
    "department": "Morbihan",
    "region": "Bretagne",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-17T08:07:53+00:00",
    "changes": [
     {
@@ -2275,7 +2269,7 @@
    "postcode": "13001",
    "department": "Bouches-du-Rhône",
    "region": "Provence-Alpes-Côte d'Azur",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-27T05:54:11+00:00",
    "changes": [],
    "id": "lisnard-2026-12-16-marseille-1900"
@@ -2306,7 +2300,7 @@
    "postcode": "73000",
    "department": "Savoie",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-12-01T07:04:50+00:00",
    "changes": [],
    "id": "melenchon-2026-12-16-chambery-1900"
@@ -2318,8 +2312,8 @@
    "date": "2026-12-16",
    "time": null,
    "city": "Pessac",
-   "venue": "Salle Bellegrave (Avenue du Colonel Robert Jacqui",
-   "address": "33600 Pessac)",
+   "venue": "Salle Bellegrave",
+   "address": "Avenue du Colonel Robert Jacqui, 33600 Pessac",
    "speakers": [
     "Édouard Philippe"
    ],
@@ -2328,14 +2322,14 @@
    "url": "https://action.edouardphilippe.fr/fr/online-form/10d94d4b-reunion-publique-ep-pessac",
    "source": "edouardphilippe.fr",
    "status": "a_confirmer",
-   "status_note": "Date et ville annoncées par l'équipe d'Édouard Philippe ; lieu et horaire à venir.",
+   "status_note": "Date et lieu annoncés par l'équipe d'Édouard Philippe ; horaire à venir.",
    "source_kind": "officiel",
-   "lat": 44.78747,
-   "lon": -0.67593,
+   "lat": 44.81135,
+   "lon": -0.63085,
    "postcode": "33600",
    "department": "Gironde",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-22T13:45:56+00:00",
    "changes": [],
    "id": "philippe-2026-12-16-pessac"
@@ -2364,7 +2358,7 @@
    "postcode": "22000",
    "department": "Côtes-d'Armor",
    "region": "Bretagne",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-17T08:07:53+00:00",
    "changes": [],
    "id": "arthaud-2026-12-17-saint-brieuc-1900"
@@ -2391,7 +2385,7 @@
    "postcode": "78390",
    "department": "Yvelines",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-30T06:00:25+00:00",
    "changes": [],
    "id": "lisnard-2026-12-17-bois-d-arcy-1900"
@@ -2418,7 +2412,7 @@
    "postcode": "41100",
    "department": "Loir-et-Cher",
    "region": "Centre-Val de Loire",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-30T06:00:25+00:00",
    "changes": [],
    "id": "lisnard-2026-12-17-vendome-1900"
@@ -2445,7 +2439,7 @@
    "postcode": "78390",
    "department": "Yvelines",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-30T06:00:25+00:00",
    "changes": [],
    "id": "lisnard-2026-12-17-bois-darcy-1900"
@@ -2476,7 +2470,7 @@
    "postcode": "51100",
    "department": "Marne",
    "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-12-01T07:04:50+00:00",
    "changes": [],
    "id": "melenchon-2026-12-17-reims-1900"
@@ -2503,7 +2497,7 @@
    "postcode": "57000",
    "department": "Moselle",
    "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "lisnard-2026-12-18-metz-1830"
@@ -2530,7 +2524,7 @@
    "postcode": "95220",
    "department": "Val-d'Oise",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-28T05:49:49+00:00",
    "changes": [],
    "id": "lisnard-2026-12-18-herblay-sur-seine-1930"
@@ -2557,10 +2551,37 @@
    "postcode": "71200",
    "department": "Saône-et-Loire",
    "region": "Bourgogne-Franche-Comté",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-28T05:49:49+00:00",
    "changes": [],
    "id": "lisnard-2026-12-21-le-creusot-1900"
+  },
+  {
+   "candidate_id": "lisnard",
+   "title": "Réunion publique - Secteur Vichy",
+   "date": "2026-12-21",
+   "time": "19:00",
+   "city": "Cusset",
+   "venue": "Espace Chambon",
+   "address": null,
+   "speakers": [],
+   "with_candidate": false,
+   "type": "reunion",
+   "access": "public",
+   "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-secteur-vichy-cusset-2026-12-21/",
+   "source": "unenouvelleenergie.fr",
+   "source_kind": "officiel",
+   "status": "confirme",
+   "status_note": null,
+   "lat": 46.13342,
+   "lon": 3.47332,
+   "postcode": "03300",
+   "department": "Allier",
+   "region": "Auvergne-Rhône-Alpes",
+   "verified_at": "2026-12-03T07:16:29+00:00",
+   "first_seen": "2026-12-03T07:16:29+00:00",
+   "changes": [],
+   "id": "lisnard-2026-12-21-cusset-1900"
   },
   {
    "candidate_id": "melenchon",
@@ -2586,7 +2607,7 @@
    "postcode": "34470",
    "department": "Hérault",
    "region": "Occitanie",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "melenchon-2027-01-09-perols-1500"
@@ -2615,7 +2636,7 @@
    "postcode": "80000",
    "department": "Somme",
    "region": "Hauts-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-19T13:03:58+00:00",
    "changes": [],
    "id": "arthaud-2027-01-12-amiens-1830"
@@ -2644,7 +2665,7 @@
    "postcode": "10000",
    "department": "Aube",
    "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-17T08:07:53+00:00",
    "changes": [],
    "id": "arthaud-2027-01-13-troyes-1800"
@@ -2673,7 +2694,7 @@
    "postcode": "76600",
    "department": "Seine-Maritime",
    "region": "Normandie",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-24T05:51:34+00:00",
    "changes": [],
    "id": "arthaud-2027-01-19-le-havre-1830"
@@ -2702,7 +2723,7 @@
    "postcode": "67000",
    "department": "Bas-Rhin",
    "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-22T13:45:56+00:00",
    "changes": [],
    "id": "arthaud-2027-01-21-strasbourg-1800"
@@ -2732,7 +2753,7 @@
    "postcode": "75001",
    "department": "Paris",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-01-24-paris-1500"
@@ -2761,7 +2782,7 @@
    "postcode": "62223",
    "department": "Pas-de-Calais",
    "region": "Hauts-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "philippe-2027-01-24-arras"
@@ -2790,7 +2811,7 @@
    "postcode": "03100",
    "department": "Allier",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-12-01T07:04:50+00:00",
    "changes": [],
    "id": "arthaud-2027-01-26-montlucon-1800"
@@ -2819,7 +2840,7 @@
    "postcode": "69200",
    "department": "Rhône",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-01-30-lyon-1500"
@@ -2846,7 +2867,7 @@
    "postcode": "86000",
    "department": "Vienne",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-29T05:48:54+00:00",
    "changes": [],
    "id": "arthaud-2027-02-01-poitiers-1900"
@@ -2875,7 +2896,7 @@
    "postcode": "25000",
    "department": "Doubs",
    "region": "Bourgogne-Franche-Comté",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-02-03-besancon-1800"
@@ -2904,7 +2925,7 @@
    "postcode": "44000",
    "department": "Loire-Atlantique",
    "region": "Pays de la Loire",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-02-06-nantes-1500"
@@ -2933,7 +2954,7 @@
    "postcode": "87000",
    "department": "Haute-Vienne",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-02-08-limoges-1900"
@@ -2962,7 +2983,7 @@
    "postcode": "42000",
    "department": "Loire",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-02-10-saint-etienne-1930"
@@ -2991,7 +3012,7 @@
    "postcode": "63000",
    "department": "Puy-de-Dôme",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-02-11-clermont-ferrand-1830"
@@ -3020,7 +3041,7 @@
    "postcode": "06000",
    "department": "Alpes-Maritimes",
    "region": "Provence-Alpes-Côte d'Azur",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "arthaud-2027-02-13-nice-1530"
@@ -3049,7 +3070,7 @@
    "postcode": "76000",
    "department": "Seine-Maritime",
    "region": "Normandie",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-02-18-rouen-1900"
@@ -3078,7 +3099,7 @@
    "postcode": "54000",
    "department": "Meurthe-et-Moselle",
    "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-30T06:00:25+00:00",
    "changes": [],
    "id": "arthaud-2027-02-19-nancy-1800"
@@ -3143,7 +3164,7 @@
    "postcode": "17000",
    "department": "Charente-Maritime",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-03-04-la-rochelle-1830"
@@ -3172,7 +3193,7 @@
    "postcode": "38130",
    "department": "Isère",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-12-01T07:04:50+00:00",
    "changes": [],
    "id": "arthaud-2027-03-12-grenoble-1830"
@@ -3199,7 +3220,7 @@
    "postcode": "25200",
    "department": "Doubs",
    "region": "Bourgogne-Franche-Comté",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-03-13-montbeliard-1500"
@@ -3228,7 +3249,7 @@
    "postcode": "57000",
    "department": "Moselle",
    "region": "Grand Est",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-03-21-metz-1130"
@@ -3257,7 +3278,7 @@
    "postcode": "31000",
    "department": "Haute-Garonne",
    "region": "Occitanie",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-24T05:51:34+00:00",
    "changes": [],
    "id": "arthaud-2027-03-24-toulouse-1900"
@@ -3287,7 +3308,7 @@
    "postcode": "75001",
    "department": "Paris",
    "region": "Île-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-04-04-paris-1500"
@@ -3316,7 +3337,7 @@
    "postcode": "59000",
    "department": "Nord",
    "region": "Hauts-de-France",
-   "verified_at": "2026-12-02T07:04:41+00:00",
+   "verified_at": "2026-12-03T07:16:29+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "arthaud-2027-04-16-lille-1930"
