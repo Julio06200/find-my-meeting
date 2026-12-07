@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-07T06:01:15+00:00",
+ "updated_at": "2026-12-07T08:26:48+00:00",
  "note": "Sources : sites de campagne, agendas des partis et presse. Vérifiez toujours auprès de l'organisateur.",
  "meetings": [
   {
@@ -532,6 +532,36 @@
    "id": "melenchon-2026-12-09-lanester-2030"
   },
   {
+   "candidate_id": "lalanne",
+   "title": "Meeting de Francis Lalanne et Dieudonné à Saint-Nazaire",
+   "type": "meeting",
+   "date": "2026-12-09",
+   "time": null,
+   "city": "Saint-Nazaire",
+   "venue": null,
+   "address": null,
+   "speakers": [
+    "Francis Lalanne",
+    "Dieudonné"
+   ],
+   "with_candidate": true,
+   "access": "a_verifier",
+   "url": "https://www.titrespresse.com/31554342603/duo-dieudonne-francis",
+   "source": "actu.fr via Titres Presse",
+   "status": "a_confirmer",
+   "status_note": "Lieu non communiqué ; un collectif demande l'interdiction du meeting",
+   "source_kind": "presse",
+   "lat": 47.27525,
+   "lon": -2.24249,
+   "postcode": "44600",
+   "department": "Loire-Atlantique",
+   "region": "Pays de la Loire",
+   "verified_at": "2026-12-07T08:26:47+00:00",
+   "first_seen": "2026-12-07T08:26:47+00:00",
+   "changes": [],
+   "id": "lalanne-2026-12-09-saint-nazaire"
+  },
+  {
    "candidate_id": "arthaud",
    "title": "Réunion publique à Valence",
    "type": "reunion",
@@ -850,6 +880,35 @@
    "first_seen": "2026-11-28T11:18:52+00:00",
    "changes": [],
    "id": "retailleau-2026-12-10-compiegne"
+  },
+  {
+   "candidate_id": "attal",
+   "title": "Réunion publique de Gabriel Attal à Granville",
+   "type": "reunion",
+   "date": "2026-12-10",
+   "time": null,
+   "city": "Granville",
+   "venue": null,
+   "address": null,
+   "speakers": [
+    "Gabriel Attal"
+   ],
+   "with_candidate": true,
+   "access": "a_verifier",
+   "url": "https://www.titrespresse.com/31828262603/gabriel-attal-sud",
+   "source": "France Bleu via Titres Presse",
+   "status": "a_confirmer",
+   "status_note": "Annoncée par la presse (fin de journée après une visite au Mont-Saint-Michel) ; horaire et salle non précisés",
+   "source_kind": "presse",
+   "lat": 48.83071,
+   "lon": -1.57398,
+   "postcode": "50400",
+   "department": "Manche",
+   "region": "Normandie",
+   "verified_at": "2026-12-07T08:26:47+00:00",
+   "first_seen": "2026-12-07T08:26:47+00:00",
+   "changes": [],
+   "id": "attal-2026-12-10-granville"
   },
   {
    "candidate_id": "arthaud",
@@ -1545,6 +1604,35 @@
    "first_seen": "2026-12-05T05:51:39+00:00",
    "changes": [],
    "id": "lisnard-2026-12-14-carbon-blanc-1830"
+  },
+  {
+   "candidate_id": "roussel",
+   "title": "Meeting de Fabien Roussel à Echirolles",
+   "type": "meeting",
+   "date": "2026-12-14",
+   "time": "18:30",
+   "city": "Echirolles",
+   "venue": "Salle des fêtes",
+   "address": null,
+   "speakers": [
+    "Fabien Roussel"
+   ],
+   "with_candidate": true,
+   "access": "inscription",
+   "url": "https://assets.nationbuilder.com/pcf/pages/46226/attachments/original/1796298829/document_1111_CommunisteS.pdf",
+   "source": "PCF - bulletin CommunisteS n°1111",
+   "status": "confirme",
+   "status_note": null,
+   "source_kind": "officiel",
+   "lat": 45.14612,
+   "lon": 5.71504,
+   "postcode": "38130",
+   "department": "Isère",
+   "region": "Auvergne-Rhône-Alpes",
+   "verified_at": "2026-12-07T08:26:47+00:00",
+   "first_seen": "2026-12-07T08:26:47+00:00",
+   "changes": [],
+   "id": "roussel-2026-12-14-echirolles-1830"
   },
   {
    "candidate_id": "lisnard",
