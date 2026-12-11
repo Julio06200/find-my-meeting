@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-11T06:37:02+00:00",
+ "updated_at": "2026-12-11T07:43:08+00:00",
  "note": "Sources : sites de campagne, agendas des partis et presse. Vérifiez toujours auprès de l'organisateur.",
  "meetings": [
   {
@@ -855,24 +855,24 @@
    "time": "19:00",
    "city": "Paris",
    "venue": "Le M. Musée du Vin",
-   "address": null,
+   "address": "5 square Charles Dickens, 75016 Paris",
    "speakers": [
-    "David Lisnard"
+    "Quentin Hoster"
    ],
-   "with_candidate": true,
+   "with_candidate": false,
    "type": "reunion",
-   "access": "public",
+   "access": "inscription",
    "url": "https://www.unenouvelleenergie.fr/event/reunion-publique-tous-avec-david-lisnard-paris-2026-12-14/",
    "source": "unenouvelleenergie.fr",
    "source_kind": "officiel",
-   "status": "a_confirmer",
-   "status_note": "N'apparaît plus sur l'agenda officiel depuis le 2026-12-04 (modifié ou annulé ?).",
-   "lat": 48.859,
-   "lon": 2.347,
-   "postcode": "75001",
+   "status": "confirme",
+   "status_note": "Page officielle toujours en ligne le 11/12/2026 avec date, horaire et lieu, toujours ouverte aux inscriptions ; réunion de soutiens en présence de Quentin Hoster (DGA de Nouvelle Énergie), présence de David Lisnard non annoncée.",
+   "lat": 48.85757,
+   "lon": 2.28465,
+   "postcode": "75016",
    "department": "Paris",
    "region": "Île-de-France",
-   "verified_at": "2026-12-03T07:16:29+00:00",
+   "verified_at": "2026-12-11T07:43:07+00:00",
    "first_seen": "2026-12-03T07:16:29+00:00",
    "changes": [],
    "id": "lisnard-2026-12-14-paris-1900"
