@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-12T06:22:03+00:00",
+ "updated_at": "2026-12-12T08:04:53+00:00",
  "note": "Sources : sites de campagne, agendas des partis et presse. Vérifiez toujours auprès de l'organisateur.",
  "meetings": [
   {
@@ -473,6 +473,35 @@
   },
   {
    "candidate_id": "lisnard",
+   "title": "Séance de dédicace de David Lisnard à Sainte-Foy-lès-Lyon",
+   "type": "rencontre",
+   "date": "2026-12-14",
+   "time": "12:00",
+   "city": "Sainte-Foy-lès-Lyon",
+   "venue": "Librairie",
+   "address": "36 Grande rue, Sainte-Foy-lès-Lyon",
+   "speakers": [
+    "David Lisnard"
+   ],
+   "with_candidate": true,
+   "access": "a_verifier",
+   "url": "https://www.lyonmag.com/article/155229/le-candidat-a-la-presidentielle-2027-david-lisnard-bientot-en-dedicace-a-sainte-foy-les-lyon",
+   "source": "LyonMag",
+   "status": "a_confirmer",
+   "status_note": "Dédicace de son livre (et non meeting), annoncée par la presse entre 12h et 14h ; absente de l'agenda officiel, conditions d'accès non précisées.",
+   "source_kind": "presse",
+   "lat": 45.73488,
+   "lon": 4.80396,
+   "postcode": "69110",
+   "department": "Rhône",
+   "region": "Auvergne-Rhône-Alpes",
+   "verified_at": "2026-12-12T08:04:53+00:00",
+   "first_seen": "2026-12-12T08:04:53+00:00",
+   "changes": [],
+   "id": "lisnard-2026-12-14-sainte-foy-les-lyon-1200"
+  },
+  {
+   "candidate_id": "lisnard",
    "title": "Rencontre Entrepreneuriat Nouvelle Énergie Vosges : la Bresse",
    "date": "2026-12-14",
    "time": "18:00",
@@ -554,7 +583,7 @@
   },
   {
    "candidate_id": "roussel",
-   "title": "Meeting de Fabien Roussel à Echirolles",
+   "title": "Meeting de Fabien Roussel à Echirolles (date du 14 décembre erronée)",
    "type": "meeting",
    "date": "2026-12-14",
    "time": "18:30",
@@ -565,18 +594,18 @@
     "Fabien Roussel"
    ],
    "with_candidate": true,
-   "access": "inscription",
+   "access": "public",
    "url": "https://assets.nationbuilder.com/pcf/pages/46226/attachments/original/1796298829/document_1111_CommunisteS.pdf",
-   "source": "PCF - bulletin CommunisteS n°1111",
-   "status": "confirme",
-   "status_note": null,
+   "source": "PCF - CommunisteS n°1111",
+   "status": "annule",
+   "status_note": "Pas de meeting le 14 : l'agenda officiel fabienroussel2027.fr et la presse (mesinfos) placent le meeting d'Echirolles le mardi 15 décembre 2026 à 18h30.",
    "source_kind": "officiel",
    "lat": 45.14612,
    "lon": 5.71504,
    "postcode": "38130",
    "department": "Isère",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-09T07:54:31+00:00",
+   "verified_at": "2026-12-12T08:04:53+00:00",
    "first_seen": "2026-12-07T08:26:47+00:00",
    "changes": [],
    "id": "roussel-2026-12-14-echirolles-1830"
@@ -726,6 +755,35 @@
    "first_seen": "2026-11-21T11:04:19+00:00",
    "changes": [],
    "id": "lisnard-2026-12-15-saint-loup-de-buffigny-1830"
+  },
+  {
+   "candidate_id": "roussel",
+   "title": "Meeting de Fabien Roussel à Echirolles",
+   "type": "meeting",
+   "date": "2026-12-15",
+   "time": "18:30",
+   "city": "Echirolles",
+   "venue": "Salle des fêtes d'Echirolles",
+   "address": "19 avenue du 8 Mai 1945, 38130 Echirolles",
+   "speakers": [
+    "Fabien Roussel"
+   ],
+   "with_candidate": true,
+   "access": "public",
+   "url": "https://www.fabienroussel2027.fr/events/6uAGmce76HiHSM4krUDNJz/meeting-echirolles",
+   "source": "fabienroussel2027.fr",
+   "status": "confirme",
+   "status_note": "Date corrigée : l'agenda officiel de campagne annonce le mardi 15 décembre (et non le 14 comme dans le bulletin PCF). Formulaire d'inscription facultatif sur la page.",
+   "source_kind": "officiel",
+   "lat": 45.15011,
+   "lon": 5.71848,
+   "postcode": "38130",
+   "department": "Isère",
+   "region": "Auvergne-Rhône-Alpes",
+   "verified_at": "2026-12-12T08:04:53+00:00",
+   "first_seen": "2026-12-12T08:04:53+00:00",
+   "changes": [],
+   "id": "roussel-2026-12-15-echirolles-1830"
   },
   {
    "candidate_id": "arthaud",
@@ -1659,7 +1717,7 @@
    "postcode": "75001",
    "department": "Paris",
    "region": "Île-de-France",
-   "verified_at": "2026-12-09T07:54:31+00:00",
+   "verified_at": "2026-12-12T08:04:53+00:00",
    "first_seen": "2026-12-09T07:54:31+00:00",
    "changes": [],
    "id": "roussel-2027-01-11-paris-1830"
@@ -2130,7 +2188,7 @@
    "postcode": "75001",
    "department": "Paris",
    "region": "Île-de-France",
-   "verified_at": "2026-12-09T07:54:31+00:00",
+   "verified_at": "2026-12-12T08:04:53+00:00",
    "first_seen": "2026-12-09T07:54:31+00:00",
    "changes": [],
    "id": "roussel-2027-02-06-paris"
