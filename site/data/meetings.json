@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-13T06:59:58+00:00",
+ "updated_at": "2026-12-13T09:11:57+00:00",
  "note": "Sources : sites de campagne, agendas des partis et presse. Vérifiez toujours auprès de l'organisateur.",
  "meetings": [
   {
@@ -878,6 +878,36 @@
    "first_seen": "2026-12-01T07:04:50+00:00",
    "changes": [],
    "id": "melenchon-2026-12-16-chambery-1900"
+  },
+  {
+   "candidate_id": "lalanne",
+   "title": "Réunion publique de Francis Lalanne et Dieudonné à Saint-Cyr-l'École",
+   "type": "reunion",
+   "date": "2026-12-16",
+   "time": "20:00",
+   "city": "Saint-Cyr-l'École",
+   "venue": "Salle des fêtes municipale (Maison des associations Simone-Veil)",
+   "address": "14 avenue Tom Morel, 78210 Saint-Cyr-l'École",
+   "speakers": [
+    "Francis Lalanne",
+    "Dieudonné"
+   ],
+   "with_candidate": true,
+   "access": "public",
+   "url": "https://www.infosyvelines.fr/articles/saint-cyr-lecole-ecole-francis-lalanne-dieudonne-reunion",
+   "source": "Infos Yvelines",
+   "status": "a_confirmer",
+   "status_note": "Annoncé par la presse locale (entrée libre et gratuite). Le préfet des Yvelines pourrait interdire la venue de Dieudonné : aucune décision au 11 décembre.",
+   "source_kind": "presse",
+   "lat": 48.80734,
+   "lon": 2.06275,
+   "postcode": "78210",
+   "department": "Yvelines",
+   "region": "Île-de-France",
+   "verified_at": "2026-12-13T09:11:57+00:00",
+   "first_seen": "2026-12-13T09:11:57+00:00",
+   "changes": [],
+   "id": "lalanne-2026-12-16-saint-cyr-l-ecole-2000"
   },
   {
    "candidate_id": "philippe",
