@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-16T00:54:25+00:00",
+ "updated_at": "2026-12-16T08:13:45+00:00",
  "note": "Sources : sites de campagne, agendas des partis et presse. Vérifiez toujours auprès de l'organisateur.",
  "meetings": [
   {
@@ -199,17 +199,17 @@
    ],
    "with_candidate": true,
    "access": "public",
-   "url": "https://www.infosyvelines.fr/articles/saint-cyr-lecole-ecole-francis-lalanne-dieudonne-reunion",
-   "source": "Infos Yvelines",
-   "status": "a_confirmer",
-   "status_note": "Annoncé par la presse locale (entrée libre et gratuite). Le préfet des Yvelines pourrait interdire la venue de Dieudonné : aucune décision au 11 décembre.",
+   "url": "https://actu.fr/ile-de-france/saint-cyr-l-ecole_78545/presidentielle-2027-pourquoi-francis-lalanne-ne-viendra-pas-en-meeting-dans-les-yvelines_65182167.html",
+   "source": "actu.fr",
+   "status": "annule",
+   "status_note": "Selon actu.fr (15/12), Francis Lalanne ne viendra pas tenir ce meeting dans les Yvelines ; motif non précisé dans l'extrait consulté.",
    "source_kind": "presse",
    "lat": 48.80734,
    "lon": 2.06275,
    "postcode": "78210",
    "department": "Yvelines",
    "region": "Île-de-France",
-   "verified_at": "2026-12-13T09:11:57+00:00",
+   "verified_at": "2026-12-16T08:13:32+00:00",
    "first_seen": "2026-12-13T09:11:57+00:00",
    "changes": [],
    "id": "lalanne-2026-12-16-saint-cyr-l-ecole-2000"
@@ -502,6 +502,35 @@
    "first_seen": "2026-12-11T06:28:09+00:00",
    "changes": [],
    "id": "melenchon-2026-12-17-bastia-2000"
+  },
+  {
+   "candidate_id": "retailleau",
+   "title": "Rencontre avec Bruno Retailleau à Nîmes",
+   "type": "rencontre",
+   "date": "2026-12-18",
+   "time": "12:00",
+   "city": "Nîmes",
+   "venue": "Maison des Professions Libérales et de Santé",
+   "address": null,
+   "speakers": [
+    "Bruno Retailleau"
+   ],
+   "with_candidate": true,
+   "access": "a_verifier",
+   "url": "https://www.ici.fr/occitanie/gard-30/nimes/bruno-retailleau-le-candidat-lr-a-l-election-presidentielle-2027-en-campagne-a-nimes-1399404",
+   "source": "ici (France Bleu) Gard",
+   "status": "a_confirmer",
+   "status_note": "Annoncé par la presse locale : Bruno Retailleau répondra aux questions des citoyens venus le rencontrer, à partir de 12h. Conditions d'accès non précisées.",
+   "source_kind": "presse",
+   "lat": 43.81465,
+   "lon": 4.35629,
+   "postcode": "30000",
+   "department": "Gard",
+   "region": "Occitanie",
+   "verified_at": "2026-12-16T08:13:32+00:00",
+   "first_seen": "2026-12-16T08:13:32+00:00",
+   "changes": [],
+   "id": "retailleau-2026-12-18-nimes-1200"
   },
   {
    "candidate_id": "lisnard",

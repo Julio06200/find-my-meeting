@@ -11,10 +11,28 @@
     "speakers": ["Francis Lalanne", "Dieudonné"],
     "with_candidate": true,
     "access": "public",
-    "url": "https://www.infosyvelines.fr/articles/saint-cyr-lecole-ecole-francis-lalanne-dieudonne-reunion",
-    "source": "Infos Yvelines",
+    "url": "https://actu.fr/ile-de-france/saint-cyr-l-ecole_78545/presidentielle-2027-pourquoi-francis-lalanne-ne-viendra-pas-en-meeting-dans-les-yvelines_65182167.html",
+    "source": "actu.fr",
+    "source_kind": "presse",
+    "status": "annule",
+    "status_note": "Selon actu.fr (15/12), Francis Lalanne ne viendra pas tenir ce meeting dans les Yvelines ; motif non précisé dans l'extrait consulté."
+  },
+  {
+    "candidate_id": "retailleau",
+    "title": "Rencontre avec Bruno Retailleau à Nîmes",
+    "type": "rencontre",
+    "date": "2026-12-18",
+    "time": "12:00",
+    "city": "Nîmes",
+    "venue": "Maison des Professions Libérales et de Santé",
+    "address": null,
+    "speakers": ["Bruno Retailleau"],
+    "with_candidate": true,
+    "access": "a_verifier",
+    "url": "https://www.ici.fr/occitanie/gard-30/nimes/bruno-retailleau-le-candidat-lr-a-l-election-presidentielle-2027-en-campagne-a-nimes-1399404",
+    "source": "ici (France Bleu) Gard",
     "source_kind": "presse",
     "status": "a_confirmer",
-    "status_note": "Annoncé par la presse locale (entrée libre et gratuite). Le préfet des Yvelines pourrait interdire la venue de Dieudonné : aucune décision au 11 décembre."
+    "status_note": "Annoncé par la presse locale : Bruno Retailleau répondra aux questions des citoyens venus le rencontrer, à partir de 12h. Conditions d'accès non précisées."
   }
 ]
