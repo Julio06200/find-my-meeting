@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-18T10:56:10+00:00",
+ "updated_at": "2026-12-18T14:27:12+00:00",
  "note": "Sources : sites de campagne, agendas des partis et presse. Vérifiez toujours auprès de l'organisateur.",
  "meetings": [
   {
@@ -703,6 +703,35 @@
    "first_seen": "2026-12-16T00:53:28+00:00",
    "changes": [],
    "id": "melenchon-2027-01-15-les-echelles-1900"
+  },
+  {
+   "candidate_id": "le-pen",
+   "title": "Meeting de Marine Le Pen à Vannes",
+   "type": "meeting",
+   "date": "2027-01-16",
+   "time": "15:00",
+   "city": "Vannes",
+   "venue": "Parc des expositions Chorus",
+   "address": null,
+   "speakers": [
+    "Marine Le Pen"
+   ],
+   "with_candidate": true,
+   "access": "a_verifier",
+   "url": "https://www.breizh-info.com/2026/12/16/266299/marine-le-pen-a-vannes-le-16-janvier-le-rn-lance-son-annee-presidentielle-en-bretagne/",
+   "source": "Breizh-info (d'après l'AFP)",
+   "status": "a_confirmer",
+   "status_note": "Date et lieu confirmés à l'AFP par l'équipe de campagne le 14/12, pas encore sur un agenda officiel ; horaire de 15h relevé dans la presse régionale (via titrespresse.com), modalités d'accès non précisées.",
+   "source_kind": "presse",
+   "lat": 47.65932,
+   "lon": -2.75692,
+   "postcode": "56000",
+   "department": "Morbihan",
+   "region": "Bretagne",
+   "verified_at": "2026-12-18T14:27:11+00:00",
+   "first_seen": "2026-12-18T14:27:11+00:00",
+   "changes": [],
+   "id": "le-pen-2027-01-16-vannes-1500"
   },
   {
    "candidate_id": "arthaud",
