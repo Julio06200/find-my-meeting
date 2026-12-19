@@ -62,7 +62,7 @@
   }
   const host = (u) => { try { return new URL(u).hostname.replace(/^www\./, ""); } catch { return ""; } };
 
-  const TYPE_LABEL = { meeting: "Meeting", reunion: "Réunion publique", rencontre: "Rencontre", debat: "Débat" };
+  const TYPE_LABEL = { meeting: "Meeting", reunion: "Réunion publique", rencontre: "Rencontre", debat: "Débat", deplacement: "Déplacement" };
   const STATUS_LABEL = { confirme: "Confirmé", a_confirmer: "À confirmer", annule: "Annulé" };
   const KIND_LABEL = { officiel: "Agenda officiel", organisateur: "Site de l'organisateur", presse: "Article de presse" };
   const FIELD_LABEL = { date: "date", time: "horaire", city: "commune", venue: "lieu" };

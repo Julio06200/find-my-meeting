@@ -22,6 +22,7 @@ import re
 import sys
 import time
 import unicodedata
+import urllib.error
 import urllib.parse
 import urllib.request
 from concurrent.futures import ThreadPoolExecutor
@@ -45,7 +46,7 @@ USER_AGENT = "FindMyMeeting/1.0 (scraper)"
 class Event(BaseModel):
     candidate_id: str
     title: str
-    type: str = "meeting"  # meeting | reunion | rencontre | debat
+    type: str = "meeting"  # meeting | reunion | rencontre | debat | deplacement
     date: str  # YYYY-MM-DD
     time: Optional[str] = None  # HH:MM
     city: str
@@ -305,6 +306,20 @@ def normalize(ev: dict, now_iso: str, cands: Dict[str, dict]) -> Optional[dict]:
 TRACKED = ("date", "time", "city", "venue")
 
 
+def page_gone(url: str) -> bool:
+    """True seulement si la page répond clairement 404 / 410 (une panne réseau ne compte pas)."""
+    if not url.startswith("http"):
+        return False
+    try:
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (compatible; FindMyMeeting/1.0)"})
+        urllib.request.urlopen(req, timeout=20).close()
+        return False
+    except urllib.error.HTTPError as e:
+        return e.code in (404, 410)
+    except Exception:
+        return False
+
+
 def find_match(pool: List[dict], e: dict) -> Optional[dict]:
     """Même événement = même candidat et (même page d'événement, ou même date + même commune)."""
     same_c = [x for x in pool if x["candidate_id"] == e["candidate_id"]]
@@ -354,11 +369,16 @@ def merge(existing: List[dict], fresh: List[dict], now_iso: str, ok_sources: set
                 if f == "venue" and re.search(r"nouveau lieu|à venir|à définir|à préciser", f"{old} {new}", re.I):
                     continue  # « Attention nouveau lieu » n'est pas un lieu
                 x.setdefault("changes", []).append({"at": now_iso[:10], "field": f, "old": old, "new": new})
+            press_only = e.get("source_kind") == "presse" and x.get("source_kind") == "presse"
             for k, v in e.items():
                 if k in ("id", "first_seen", "changes"):
                     continue
+                if press_only and x.get(k) not in (None, "", []):
+                    continue  # presse contre presse : on complète sans écraser une fiche déjà vérifiée
                 if v not in (None, "", []):
                     x[k] = v
+            if e.get("status") == "confirme" and not e.get("status_note"):
+                x["status_note"] = None  # une note « horaire à venir » devenue fausse
         else:
             # source plus faible : on ne garde que l'info d'annulation et la date de vérification
             if e.get("status") == "annule":
@@ -372,6 +392,10 @@ def merge(existing: List[dict], fresh: List[dict], now_iso: str, ok_sources: set
             continue
         if x.get("url") in raw_urls:  # vu sur la page officielle (même si le géocodage a échoué aujourd'hui)
             x["verified_at"] = now_iso
+            continue
+        if x.get("source_kind") == "officiel" and x.get("status") == "confirme" and page_gone(x.get("url", "")):
+            x["status"] = "a_confirmer"
+            x["status_note"] = f"La page officielle de cet événement a été retirée le {now_iso[:10]} (modifié ou annulé ?)."
             continue
         if domain(x.get("url", "")) in ok_sources and x.get("status") == "confirme":
             x["status"] = "a_confirmer"
@@ -415,6 +439,7 @@ def main() -> int:
     ap.add_argument("--bundle-only", action="store_true")
     ap.add_argument("--ai", action="store_true", help="ajoute la recherche web via l'API Claude (payant)")
     ap.add_argument("--workers", type=int, default=4)
+    ap.add_argument("--no-press", action="store_true", help="sans la veille presse (Bing / Google News)")
     args = ap.parse_args()
 
     if args.bundle_only:
@@ -442,6 +467,15 @@ def main() -> int:
 
         evs, ok_sources = parsers.run_all()
         raw.extend(evs)
+
+        # 2) veille presse gratuite (Bing News + Google News) : annonces « à confirmer »
+        if not args.no_press:
+            import press
+
+            try:
+                raw.extend(press.run(candidates))
+            except Exception as e:  # la presse ne doit jamais bloquer la mise à jour des agendas officiels
+                print(f"  ! presse : échec ({type(e).__name__}: {e})")
 
     if args.ai and not args.import_file:
         # 2) option payante : recherche web par l'API Claude (si une clé est configurée)

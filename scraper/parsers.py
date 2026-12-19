@@ -8,8 +8,10 @@ COMPLETE : sources dont le lecteur voit TOUS les événements à venir. Seules c
 permettent de signaler un événement « n'apparaît plus sur l'agenda officiel ».
 
 Sites sans agenda lisible automatiquement (couverts par la veille Claude du matin) :
-Attal, Retailleau, Le Pen, Zemmour, Roussel, Tondelier, Philippot, Labib, Markovic,
-Lalanne, Polony, Riner, Dupont-Aignan (agenda sans lieux exploitables).
+Attal, Retailleau, Le Pen, Zemmour, Tondelier, Philippot, Labib, Markovic,
+Lalanne, Polony, Riner, Villepin, Dupont-Aignan (agenda sans lieux exploitables).
+Pour eux, press.py lit chaque matin la presse (Bing News + Google News) et la veille Claude
+vérifie les pistes restantes (scraper/press_leads.json).
 """
 
 from __future__ import annotations
@@ -107,7 +109,8 @@ def nice_title(s: str) -> str:
 def clean_city(c: str) -> str:
     c = re.sub(r"\s+", " ", htmllib.unescape(c or "")).strip(" ,.-")
     c = re.sub(r"\s+\d{1,2}\s*(?:e|er|ème|eme)$", "", c, flags=re.I)  # « Paris 16E » -> Paris
-    return nice_title(c) if c.isupper() else c
+    c = nice_title(c) if c.isupper() else c
+    return re.sub(r"-(En|Sur|Sous|Le|La|Les|De|Du|Des|Lès|Lez|Aux?)-", lambda m: m.group(0).lower(), c)
 
 
 def event(cid, *, title, date, city, url, source, time=None, venue=None, address=None, speakers=None,
@@ -388,17 +391,25 @@ def parse_philippe() -> List[dict]:
         if not upcoming(date):
             continue
         city_m = re.search(r"\s[àÀ]\s+(.+)$", title)
-        city = "-".join(w[:1].upper() + w[1:] for w in city_m.group(1).strip().split("-")) if city_m else ""
+        city = nice_title("-".join(w[:1].upper() + w[1:] for w in city_m.group(1).strip().split("-"))) if city_m else ""
         title = re.sub(r"\s[àÀ]\s+.+$", f" à {city}", title) if city else title
+        if re.search(r"[A-ZÉÈ]{3,}\s+[A-ZÉÈ]{3,}", title):  # titre en capitales : on le réécrit
+            kind = "Meeting" if re.search(r"meeting", title, re.I) else "Réunion publique"
+            title = f"{kind} avec Édouard Philippe" + (f" à {city}" if city else "")
         k = next((i for i, l in enumerate(lines) if l.startswith("📍")), None)
         place = ""
         if k is not None:
             place = lines[k].lstrip("📍").strip() or (lines[k + 1] if k + 1 < len(lines) else "")
+            if place.count("(") > place.count(")") and k + 1 < len(lines):  # « Salle des Familles ( » + adresse à la ligne
+                place = place + lines[k + 1]
+        pm = re.match(r"^(.+?)\s*\((.+)\)\s*$", place)  # « Salle de la Douane (16 Place d'Armes, 67500 Haguenau) »
         unknown = not place or bool(re.search(r"à venir|à préciser|communiqué|prochainement", place, re.I))
         date_line = next((l for l in lines if dm.group(0) in l), "")
         time_m = re.search(r"(\d{1,2})\s*h\s*(\d{2})?", date_line) or (None if unknown else re.search(r"(\d{1,2})\s*h\s*(\d{2})?", place))
         venue = address = None
-        if not unknown:
+        if not unknown and pm:
+            venue, address = pm.group(1).strip(), pm.group(2).strip()
+        elif not unknown:
             venue, _, address = [x.strip() for x in place.partition(",")] if "," in place else (place, "", "")
             if re.match(r"^\d", venue or ""):  # « 50 Avenue … » : c'est une adresse
                 venue, address = None, place
@@ -407,7 +418,7 @@ def parse_philippe() -> List[dict]:
         confirmed = not unknown and bool(time_m)
         e = event("philippe", title=title, date=date, city=city, venue=venue, address=address or None, url=url,
                   source="edouardphilippe.fr", time=f"{int(time_m.group(1)):02d}:{time_m.group(2) or '00'}" if time_m else None,
-                  with_candidate="Philippe" in title or "-ep-" in url, speakers=["Édouard Philippe"],
+                  with_candidate=bool(re.search(r"philippe", title, re.I)) or "-ep-" in url, speakers=["Édouard Philippe"],
                   status="confirme" if confirmed else "a_confirmer",
                   status_note=None if confirmed else ("Date et ville annoncées par l'équipe d'Édouard Philippe ; lieu et horaire à venir."
                                                       if unknown else "Date et lieu annoncés par l'équipe d'Édouard Philippe ; horaire à venir."))
@@ -501,6 +512,69 @@ def parse_kazib() -> List[dict]:
 
 # --------------------------------------------------------------------------- WordPress « The Events Calendar »
 
+def parse_roussel() -> List[dict]:
+    """pcf.fr/events (plateforme OpenAction) : un fichier .ics par événement ; on garde ceux de Fabien Roussel."""
+    out = []
+    page = fetch("https://www.pcf.fr/events")
+    for path in sorted(set(re.findall(r'/events/[A-Za-z0-9]{10,}/[a-z0-9-]+', page)))[:40]:
+        url = "https://www.pcf.fr" + path
+        try:
+            ics = fetch(url + "/calendar.ics").replace("\r\n ", "").replace("\n ", "")
+        except Exception:
+            continue
+        f = {k: v.strip() for k, v in re.findall(r"^([A-Z]+)(?:;[^:]*)?:(.*)$", ics.replace("\r", ""), re.M)}
+        summary = f.get("SUMMARY", "").replace("\\,", ",").strip()
+        if not re.search(r"roussel", summary + path, re.I):
+            continue
+        st = f.get("DTSTART", "")
+        m = re.match(r"(\d{4})(\d\d)(\d\d)T(\d\d)(\d\d)", st)
+        if not m:
+            continue
+        iso = f"{m[1]}-{m[2]}-{m[3]}T{m[4]}:{m[5]}:00" + ("Z" if st.endswith("Z") else "")
+        date, hour = paris_local(iso) if st.endswith("Z") else (iso[:10], iso[11:16])
+        if not upcoming(date):
+            continue
+        loc = [x.strip() for x in f.get("LOCATION", "").replace("\\,", ",").split(",") if x.strip() and x.strip() != "FR"]
+        cm = next((re.match(r"(\d{5})\s+(.+)", x) for x in loc if re.match(r"\d{5}\s", x)), None)
+        if not cm:
+            continue
+        address = ", ".join(loc)
+        venue = loc[0] if loc and not re.match(r"^\d", loc[0]) else None
+        e = event("roussel", title=summary, date=date, time=hour, city=cm.group(2), venue=venue, address=address,
+                  url=url, source="pcf.fr", speakers=["Fabien Roussel"], with_candidate=True)
+        if e: out.append(e)
+    return out
+
+
+def parse_attal() -> List[dict]:
+    """Grands meetings Renaissance mis en avant sur parti-renaissance.fr (pages d'inscription « grand-rassemblement »)."""
+    out = []
+    home = fetch("https://parti-renaissance.fr/")
+    for slug_ in sorted(set(re.findall(r"utilisateur\.parti-renaissance\.fr/grand-rassemblement/([a-z0-9-]+)", home)))[:10]:
+        url = f"https://utilisateur.parti-renaissance.fr/grand-rassemblement/{slug_}"
+        try:
+            lines = text_of(fetch(url))
+        except Exception:
+            continue
+        k = next((i for i, l in enumerate(lines) if DATE_RE.search(l)), None)
+        if k is None:
+            continue
+        date = iso_date(lines[k])
+        if not upcoming(date):
+            continue
+        tm = re.search(r"(\d{1,2})\s*h\s*(\d{2})?", lines[k])
+        place = lines[k + 1].lstrip("📍 ").strip() if k + 1 < len(lines) else ""
+        venue, _, city = place.rpartition(" - ") if " - " in place else (place, "", "")
+        city = re.sub(r"\s+\d{1,2}$", "", city).strip() or slug_.split("-")[-1].capitalize()
+        e = event("attal", title=f"Meeting avec Gabriel Attal à {city}", date=date, city=city,
+                  venue=venue.strip(" ,") or None, url=url, source="parti-renaissance.fr",
+                  time=f"{int(tm.group(1)):02d}:{tm.group(2) or '00'}" if tm else None,
+                  speakers=["Gabriel Attal"], with_candidate=True, access="inscription",
+                  status_note="Horaire d'ouverture des portes." if tm else None)
+        if e: out.append(e)
+    return out
+
+
 def tribe(base: str, cid: str, candidate_name: str) -> Callable[[], List[dict]]:
     def run() -> List[dict]:
         url = f"{base}/wp-json/tribe/events/v1/events?per_page=50&start_date={today().isoformat()}"
@@ -529,6 +603,8 @@ PARSERS: Dict[str, Callable[[], List[dict]]] = {
     "action.edouardphilippe.fr": parse_philippe,
     # "action.debout.fr": parse_ruffin,  # Ruffin a renoncé le 21/11/2026
     "glucks2027.fr": parse_glucksmann,
+    "pcf.fr": parse_roussel,
+    "utilisateur.parti-renaissance.fr": parse_attal,
     "anasse2027.fr": parse_kazib,
     "resistons-france.fr": tribe("https://resistons-france.fr", "lassalle", "Jean Lassalle"),
 }
