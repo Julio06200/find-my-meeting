@@ -183,6 +183,7 @@ input[type=search]::-webkit-search-cancel-button { cursor: pointer; }
 .shared-box .kicker { margin: 0 0 6px; }
 
 .pin { width: 30px; height: 30px; border-radius: 50% 50% 50% 0; transform: rotate(-45deg); border: 3px solid #fff; box-shadow: 0 2px 6px rgba(0,0,0,.35); background: var(--c); }
+.pop-others { font-size: .85em; color: #6b6985; border-top: 1px solid #eee; padding-top: 6px; }
 .pin.dashed { border-style: dashed; }
 .pin.off { background: #9a98b0; }
 .me-pin { width: 18px; height: 18px; border-radius: 50%; background: var(--red); border: 3px solid #fff; box-shadow: 0 0 0 6px rgba(229,56,59,.25); }

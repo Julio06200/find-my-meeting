@@ -347,17 +347,26 @@
     layer.clearLayers(); meLayer.clearLayers(); markers = {};
     const groups = {};
     items.forEach((m) => { const k = m.lat.toFixed(3) + "," + m.lon.toFixed(3); (groups[k] = groups[k] || []).push(m); });
+    const popupOf = (g) => g.map((x) => {
+      const cx = CANDS[x.candidate_id] || {}, sx = statusOf(x);
+      return `<div style="margin-bottom:8px"><span class="st st-${sx}">${STATUS_LABEL[sx]}</span><br><b>${esc(cx.name || "")}</b><br>${esc(fmtLong(x.date))}${x.time ? " · " + fmtTime(x.time) : ""}<br>${esc(x.title)}<br>${esc(x.venue || "")} ${esc(x.city)}<br><a href="#m=${encodeURIComponent(x.id)}">Voir la fiche</a> · <a href="${esc(x.url)}" target="_blank" rel="noopener" data-track="source" data-mid="${esc(x.id)}">Source ↗</a></div>`;
+    }).join("");
     Object.values(groups).forEach((g) => {
-      const m = g[0], c = CANDS[m.candidate_id] || { color: "#302689" };
-      const st = statusOf(m);
-      const cls = st === "annule" ? "pin off" : st === "a_confirmer" ? "pin dashed" : "pin";
-      const icon = L.divIcon({ className: "", html: `<div class="${cls}" style="--c:${c.color}"></div>`, iconSize: [30, 30], iconAnchor: [15, 30], popupAnchor: [0, -28] });
-      const html = g.map((x) => {
-        const cx = CANDS[x.candidate_id] || {}, sx = statusOf(x);
-        return `<div style="margin-bottom:8px"><span class="st st-${sx}">${STATUS_LABEL[sx]}</span><br><b>${esc(cx.name || "")}</b><br>${esc(fmtLong(x.date))}${x.time ? " · " + fmtTime(x.time) : ""}<br>${esc(x.title)}<br>${esc(x.venue || "")} ${esc(x.city)}<br><a href="#m=${encodeURIComponent(x.id)}">Voir la fiche</a> · <a href="${esc(x.url)}" target="_blank" rel="noopener" data-track="source" data-mid="${esc(x.id)}">Source ↗</a></div>`;
-      }).join("");
-      const mk = L.marker([m.lat, m.lon], { icon, title: `${(CANDS[m.candidate_id] || {}).name || ""} - ${m.city}` }).bindPopup(html, { maxWidth: 260 }).addTo(layer);
-      g.forEach((x) => (markers[x.id] = mk));
+      // Une épingle par candidat : plusieurs candidats dans la même ville = épingles côte à côte, chacune à sa couleur
+      const byCand = {};
+      g.forEach((x) => (byCand[x.candidate_id] = byCand[x.candidate_id] || []).push(x));
+      const sets = Object.values(byCand).sort((a, b) => lastName(CANDS[a[0].candidate_id]).localeCompare(lastName(CANDS[b[0].candidate_id]), "fr"));
+      const n = sets.length, STEP = 32;
+      sets.forEach((cg, i) => {
+        const m = cg[0], c = CANDS[m.candidate_id] || { color: "#302689" };
+        const st = statusOf(m);
+        const cls = st === "annule" ? "pin off" : st === "a_confirmer" ? "pin dashed" : "pin";
+        const dx = Math.round((i - (n - 1) / 2) * STEP); // décalage horizontal en pixels, quel que soit le zoom
+        const icon = L.divIcon({ className: "", html: `<div class="${cls}" style="--c:${c.color}"></div>`, iconSize: [30, 30], iconAnchor: [15 - dx, 30], popupAnchor: [dx, -28] });
+        const others = n > 1 ? `<div class="pop-others">Aussi à ${esc(m.city)} : ${sets.filter((o) => o !== cg).map((o) => esc((CANDS[o[0].candidate_id] || {}).name || "")).join(", ")}</div>` : "";
+        const mk = L.marker([m.lat, m.lon], { icon, title: `${c.name || ""} - ${m.city}`, riseOnHover: true }).bindPopup(popupOf(cg) + others, { maxWidth: 260 }).addTo(layer);
+        cg.forEach((x) => (markers[x.id] = mk));
+      });
     });
     if (state.place) {
       L.marker([state.place.lat, state.place.lon], { icon: L.divIcon({ className: "", html: '<div class="me-pin"></div>', iconSize: [18, 18], iconAnchor: [9, 9] }), interactive: false, keyboard: false }).addTo(meLayer);
