@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-21",
+ "generated": "2026-12-22",
  "leads": [
   {
    "candidate_id": "le-pen",
@@ -11,6 +11,15 @@
    "source": "Zinfos974"
   },
   {
+   "candidate_id": "melenchon",
+   "date": "2026-12-22",
+   "city": null,
+   "text": "Le médiatique militant anti-narcotrafic marseillais Amine Kessaci a annoncé mardi quitter Les Écologistes en raison de l'accord conclu entre Marine Tondelier et Jean-Luc Mélenchon pour la présidentiel ...",
+   "title": "Amine Kessaci quitte totalement le parti des Écologistes",
+   "url": "https://fr.news.yahoo.com/amine-kessaci-quitte-totalement-parti-101148134.html",
+   "source": "Yahoo Actualités"
+  },
+  {
    "candidate_id": "philippot",
    "date": "2027-01-13",
    "city": null,
@@ -18,6 +27,33 @@
    "title": "Présidentielle 2027 : le candidat souverainiste Florian Philippot attendu en Dordogne",
    "url": "https://www.sudouest.fr/elections/presidentielle/presidentielle-2027-le-candidat-souverainiste-florian-philippot-attendu-en-dordogne-31929267.php",
    "source": "Sud Ouest"
+  },
+  {
+   "candidate_id": "polony",
+   "date": "2026-12-27",
+   "city": null,
+   "text": "La candidate à la présidentielle Natacha Polony a revendiqué dimanche avoir recueilli 324 promesses de parrainages d'élus.",
+   "title": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
+   "url": "https://fr.news.yahoo.com/natacha-polony-dit-avoir-obtenu-181858226.html",
+   "source": "Yahoo Actualités"
+  },
+  {
+   "candidate_id": "tondelier",
+   "date": "2026-12-22",
+   "city": null,
+   "text": "Le médiatique militant anti-narcotrafic marseillais Amine Kessaci a annoncé mardi quitter Les Écologistes en raison de l'accord conclu entre Marine Tondelier et Jean-Luc Mélenchon pour la présidentiel ...",
+   "title": "Présidentielle 2027 : « Jamais je ne pourrais militer pour LFI » … Pourquoi Amine Kessaci quitte les Écologistes",
+   "url": "https://www.20minutes.fr/politique/4271618-20261222-presidentielle-2027-jamais-pourrais-militer-lfi-pourquoi-amine-kessaci-quitte-ecologistes",
+   "source": "20 Minutes"
+  },
+  {
+   "candidate_id": "tondelier",
+   "date": "2026-12-22",
+   "city": null,
+   "text": "Le médiatique militant anti-narcotrafic marseillais Amine Kessaci a annoncé mardi quitter Les Écologistes en raison de l'accord conclu entre Marine Tondelier et Jean-Luc Mélenchon pour la présidentiel ...",
+   "title": "Amine Kessaci quitte totalement le parti des Écologistes",
+   "url": "https://www.france24.com/fr/info-en-continu/20261222-amine-kessaci-quitte-totalement-le-parti-des-%C3%A9cologistes",
+   "source": "France 24"
   }
  ]
 }
