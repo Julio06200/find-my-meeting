@@ -8,13 +8,13 @@
     "city": "Vannes",
     "venue": "Parc des expositions Chorus",
     "address": null,
-    "speakers": ["Marine Le Pen"],
+    "speakers": ["Marine Le Pen", "Jordan Bardella"],
     "with_candidate": true,
-    "access": "a_verifier",
-    "url": "https://www.breizh-info.com/2026/12/16/266299/marine-le-pen-a-vannes-le-16-janvier-le-rn-lance-son-annee-presidentielle-en-bretagne/",
-    "source": "Breizh-info (d'après l'AFP)",
+    "access": "inscription",
+    "url": "https://www.parlons-politique.fr/elections/a-vannes-le-rn-mise-sur-la-proximite-ce-que-les-meetings-de-marine-le-pen-changent-vraiment-pour-les-electeurs_33351/",
+    "source": "Parlons Politique",
     "source_kind": "presse",
     "status": "a_confirmer",
-    "status_note": "Date et lieu confirmés à l'AFP par l'équipe de campagne le 14/12, pas encore sur un agenda officiel ; horaire de 15h relevé dans la presse régionale (via titrespresse.com), modalités d'accès non précisées."
+    "status_note": "Mis à jour : selon la presse, le calendrier du RN annonce le meeting avec Jordan Bardella et la plateforme d'inscription du RN le propose gratuitement. Page officielle pas encore consultée ; horaire de 15h relevé dans la presse régionale, à confirmer."
   }
 ]
