@@ -1,5 +1,5 @@
 {
- "updated_at": "2026-12-25T17:30:50+00:00",
+ "updated_at": "2026-12-26T11:27:25+00:00",
  "note": "Sources : sites de campagne, agendas des partis et presse. Vérifiez toujours auprès de l'organisateur.",
  "meetings": [
   {
@@ -82,7 +82,7 @@
    "postcode": "57000",
    "department": "Moselle",
    "region": "Grand Est",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-13T06:56:15+00:00",
    "changes": [],
    "id": "lisnard-2026-12-28-metz-1830"
@@ -111,7 +111,7 @@
    "postcode": "97200",
    "department": "Martinique",
    "region": "Martinique",
-   "verified_at": "2026-12-25T17:30:41+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-25T17:30:41+00:00",
    "changes": [],
    "id": "arthaud-2027-01-04-fort-de-france-1800"
@@ -140,7 +140,7 @@
    "postcode": "97110",
    "department": "Guadeloupe",
    "region": "Guadeloupe",
-   "verified_at": "2026-12-25T17:30:41+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-25T17:30:41+00:00",
    "changes": [],
    "id": "arthaud-2027-01-05-pointe-a-pitre-1830"
@@ -167,7 +167,7 @@
    "postcode": "83300",
    "department": "Var",
    "region": "Provence-Alpes-Côte d'Azur",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-07T05:59:53+00:00",
    "changes": [],
    "id": "lisnard-2027-01-06-draguignan-1830"
@@ -198,7 +198,7 @@
    "postcode": "94430",
    "department": "Val-de-Marne",
    "region": "Île-de-France",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-10T06:39:46+00:00",
    "changes": [],
    "id": "melenchon-2027-01-08-chennevieres-sur-marne-1930"
@@ -227,7 +227,7 @@
    "postcode": "57000",
    "department": "Moselle",
    "region": "Grand Est",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-18T10:55:07+00:00",
    "changes": [],
    "id": "melenchon-2027-01-08-metz-1930"
@@ -256,7 +256,7 @@
    "postcode": "34470",
    "department": "Hérault",
    "region": "Occitanie",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "melenchon-2027-01-09-perols-1500"
@@ -283,7 +283,7 @@
    "postcode": "40150",
    "department": "Landes",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-08T05:52:54+00:00",
    "changes": [],
    "id": "lisnard-2027-01-10-soorts-hossegor-1500"
@@ -312,7 +312,7 @@
    "postcode": "75019",
    "department": "Paris",
    "region": "Île-de-France",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-09T07:54:31+00:00",
    "changes": [],
    "id": "roussel-2027-01-11-paris-1830"
@@ -341,7 +341,7 @@
    "postcode": "80000",
    "department": "Somme",
    "region": "Hauts-de-France",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-19T13:03:58+00:00",
    "changes": [],
    "id": "arthaud-2027-01-12-amiens-1830"
@@ -370,7 +370,7 @@
    "postcode": "10000",
    "department": "Aube",
    "region": "Grand Est",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-17T08:07:53+00:00",
    "changes": [],
    "id": "arthaud-2027-01-13-troyes-1800"
@@ -426,7 +426,7 @@
    "postcode": "02820",
    "department": "Aisne",
    "region": "Hauts-de-France",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-22T12:22:16+00:00",
    "changes": [],
    "id": "lisnard-2027-01-14-montaigu-1845"
@@ -457,7 +457,7 @@
    "postcode": "14200",
    "department": "Calvados",
    "region": "Normandie",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-19T10:26:43+00:00",
    "changes": [],
    "id": "melenchon-2027-01-14-herouville-saint-clair-1900"
@@ -487,7 +487,7 @@
    "postcode": "73360",
    "department": "Savoie",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-16T00:53:28+00:00",
    "changes": [],
    "id": "melenchon-2027-01-15-les-echelles-1900"
@@ -517,7 +517,7 @@
    "postcode": "56000",
    "department": "Morbihan",
    "region": "Bretagne",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-18T14:27:11+00:00",
    "changes": [],
    "id": "le-pen-2027-01-16-vannes-1500"
@@ -547,7 +547,7 @@
    "postcode": "05400",
    "department": "Hautes-Alpes",
    "region": "Provence-Alpes-Côte d'Azur",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-24T12:03:53+00:00",
    "changes": [],
    "id": "melenchon-2027-01-16-veynes-1700"
@@ -577,7 +577,7 @@
    "postcode": "68100",
    "department": "Haut-Rhin",
    "region": "Grand Est",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-19T10:26:43+00:00",
    "changes": [],
    "id": "melenchon-2027-01-17-mulhouse-1730"
@@ -630,12 +630,12 @@
    "source_kind": "officiel",
    "status": "confirme",
    "status_note": null,
-   "lat": 49.49789,
-   "lon": 0.12758,
+   "lat": 49.50735,
+   "lon": 0.12999,
    "postcode": "76600",
    "department": "Seine-Maritime",
    "region": "Normandie",
-   "verified_at": "2026-12-25T17:30:41+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-24T05:51:34+00:00",
    "changes": [],
    "id": "arthaud-2027-01-19-le-havre-1830"
@@ -667,7 +667,7 @@
    "postcode": "77185",
    "department": "Seine-et-Marne",
    "region": "Île-de-France",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-23T11:58:02+00:00",
    "changes": [],
    "id": "melenchon-2027-01-19-lognes-1900"
@@ -698,7 +698,7 @@
    "postcode": "69120",
    "department": "Rhône",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-16T00:53:28+00:00",
    "changes": [],
    "id": "melenchon-2027-01-20-vaulx-en-velin-1900"
@@ -725,7 +725,7 @@
    "postcode": "49000",
    "department": "Maine-et-Loire",
    "region": "Pays de la Loire",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-22T12:22:16+00:00",
    "changes": [],
    "id": "arthaud-2027-01-20-angers-1900"
@@ -754,7 +754,7 @@
    "postcode": "67000",
    "department": "Bas-Rhin",
    "region": "Grand Est",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-22T13:45:56+00:00",
    "changes": [],
    "id": "arthaud-2027-01-21-strasbourg-1800"
@@ -783,7 +783,7 @@
    "postcode": "01170",
    "department": "Ain",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-16T00:53:28+00:00",
    "changes": [],
    "id": "melenchon-2027-01-21-gex-1900"
@@ -810,7 +810,7 @@
    "postcode": "73610",
    "department": "Savoie",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-21T12:32:09+00:00",
    "changes": [],
    "id": "lisnard-2027-01-22-st-alban-de-montbel-1800"
@@ -839,7 +839,7 @@
    "postcode": "62223",
    "department": "Pas-de-Calais",
    "region": "Hauts-de-France",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "philippe-2027-01-24-arras"
@@ -864,12 +864,12 @@
    "source_kind": "officiel",
    "status": "confirme",
    "status_note": null,
-   "lat": 48.84864,
-   "lon": 2.35051,
-   "postcode": "75005",
+   "lat": 48.859,
+   "lon": 2.347,
+   "postcode": "75001",
    "department": "Paris",
    "region": "Île-de-France",
-   "verified_at": "2026-12-25T17:30:41+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-01-24-paris-1500"
@@ -898,7 +898,7 @@
    "postcode": "25400",
    "department": "Doubs",
    "region": "Bourgogne-Franche-Comté",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-19T10:26:43+00:00",
    "changes": [],
    "id": "melenchon-2027-01-25-audincourt-1830"
@@ -927,7 +927,7 @@
    "postcode": "03100",
    "department": "Allier",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-01T07:04:50+00:00",
    "changes": [],
    "id": "arthaud-2027-01-26-montlucon-1800"
@@ -954,7 +954,7 @@
    "postcode": "46100",
    "department": "Lot",
    "region": "Occitanie",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-16T00:53:28+00:00",
    "changes": [],
    "id": "melenchon-2027-01-26-figeac-1900"
@@ -983,7 +983,7 @@
    "postcode": "18000",
    "department": "Cher",
    "region": "Centre-Val de Loire",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-09T06:30:37+00:00",
    "changes": [],
    "id": "arthaud-2027-01-27-bourges-1800"
@@ -1012,7 +1012,7 @@
    "postcode": "69200",
    "department": "Rhône",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-01-30-lyon-1500"
@@ -1041,7 +1041,7 @@
    "postcode": "31300",
    "department": "Haute-Garonne",
    "region": "Occitanie",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-09T07:54:31+00:00",
    "changes": [],
    "id": "glucksmann-2027-01-31-toulouse"
@@ -1068,7 +1068,7 @@
    "postcode": "86000",
    "department": "Vienne",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-29T05:48:54+00:00",
    "changes": [],
    "id": "arthaud-2027-02-01-poitiers-1900"
@@ -1097,7 +1097,7 @@
    "postcode": "25000",
    "department": "Doubs",
    "region": "Bourgogne-Franche-Comté",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [
     {
@@ -1133,7 +1133,7 @@
    "postcode": "68100",
    "department": "Haut-Rhin",
    "region": "Grand Est",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-06T05:49:56+00:00",
    "changes": [],
    "id": "arthaud-2027-02-04-mulhouse-1730"
@@ -1163,7 +1163,7 @@
    "postcode": "70100",
    "department": "Haute-Saône",
    "region": "Bourgogne-Franche-Comté",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-12T06:19:52+00:00",
    "changes": [],
    "id": "melenchon-2027-02-05-gray-1900"
@@ -1192,7 +1192,7 @@
    "postcode": "44000",
    "department": "Loire-Atlantique",
    "region": "Pays de la Loire",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-02-06-nantes-1500"
@@ -1279,7 +1279,7 @@
    "postcode": "87000",
    "department": "Haute-Vienne",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-02-08-limoges-1900"
@@ -1308,7 +1308,7 @@
    "postcode": "42000",
    "department": "Loire",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-02-10-saint-etienne-1930"
@@ -1337,7 +1337,7 @@
    "postcode": "63000",
    "department": "Puy-de-Dôme",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-02-11-clermont-ferrand-1830"
@@ -1366,7 +1366,7 @@
    "postcode": "06000",
    "department": "Alpes-Maritimes",
    "region": "Provence-Alpes-Côte d'Azur",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "arthaud-2027-02-13-nice-1530"
@@ -1395,7 +1395,7 @@
    "postcode": "76000",
    "department": "Seine-Maritime",
    "region": "Normandie",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-02-18-rouen-1900"
@@ -1424,7 +1424,7 @@
    "postcode": "54000",
    "department": "Meurthe-et-Moselle",
    "region": "Grand Est",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-30T06:00:25+00:00",
    "changes": [],
    "id": "arthaud-2027-02-19-nancy-1800"
@@ -1489,7 +1489,7 @@
    "postcode": "17000",
    "department": "Charente-Maritime",
    "region": "Nouvelle-Aquitaine",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-03-04-la-rochelle-1830"
@@ -1518,7 +1518,7 @@
    "postcode": "38130",
    "department": "Isère",
    "region": "Auvergne-Rhône-Alpes",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-12-01T07:04:50+00:00",
    "changes": [],
    "id": "arthaud-2027-03-12-grenoble-1830"
@@ -1545,7 +1545,7 @@
    "postcode": "25200",
    "department": "Doubs",
    "region": "Bourgogne-Franche-Comté",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-03-13-montbeliard-1500"
@@ -1574,7 +1574,7 @@
    "postcode": "57000",
    "department": "Moselle",
    "region": "Grand Est",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-03-21-metz-1130"
@@ -1603,7 +1603,7 @@
    "postcode": "31000",
    "department": "Haute-Garonne",
    "region": "Occitanie",
-   "verified_at": "2026-12-25T11:54:39+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-24T05:51:34+00:00",
    "changes": [],
    "id": "arthaud-2027-03-24-toulouse-1900"
@@ -1628,12 +1628,12 @@
    "source_kind": "officiel",
    "status": "confirme",
    "status_note": null,
-   "lat": 48.88895,
-   "lon": 2.39245,
-   "postcode": "75019",
+   "lat": 48.859,
+   "lon": 2.347,
+   "postcode": "75001",
    "department": "Paris",
    "region": "Île-de-France",
-   "verified_at": "2026-12-25T17:30:41+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-23T15:52:17+00:00",
    "changes": [],
    "id": "arthaud-2027-04-04-paris-1500"
@@ -1686,12 +1686,12 @@
    "source_kind": "officiel",
    "status": "confirme",
    "status_note": null,
-   "lat": 50.61945,
-   "lon": 3.06528,
+   "lat": 50.63095,
+   "lon": 3.04539,
    "postcode": "59000",
    "department": "Nord",
    "region": "Hauts-de-France",
-   "verified_at": "2026-12-25T17:30:41+00:00",
+   "verified_at": "2026-12-26T11:24:59+00:00",
    "first_seen": "2026-11-25T05:52:03+00:00",
    "changes": [],
    "id": "arthaud-2027-04-16-lille-1930"

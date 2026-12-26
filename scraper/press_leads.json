@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-25",
+ "generated": "2026-12-26",
  "leads": [
   {
    "candidate_id": "le-pen",
@@ -20,6 +20,15 @@
    "source": "Politique Matin"
   },
   {
+   "candidate_id": "melenchon",
+   "date": "2027-04-25",
+   "city": null,
+   "text": "Les dates de la présidentielle avancées aux 11 et 25 avril, colère de Jean-Luc Mélenchon.",
+   "title": "Les dates de la présidentielle avancées aux 11 et 25 avril, colère de Jean-Luc Mélenchon",
+   "url": "https://rmc.bfmtv.com/actualites/politique/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-colere-de-jean-luc-melenchon_AN-202612230611.html",
+   "source": "RMC"
+  },
+  {
    "candidate_id": "philippot",
    "date": "2027-01-13",
    "city": null,
@@ -29,85 +38,31 @@
    "source": "Sud Ouest"
   },
   {
-   "candidate_id": "polony",
-   "date": "2026-12-27",
+   "candidate_id": "riner",
+   "date": "2026-12-26",
    "city": null,
-   "text": "La candidate à la présidentielle Natacha Polony a revendiqué dimanche avoir recueilli 324 promesses de parrainages d'élus.",
-   "title": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
-   "url": "https://fr.news.yahoo.com/natacha-polony-dit-avoir-obtenu-181858226.html",
-   "source": "Yahoo Actualités"
+   "text": "Présidentielle 2027 : \"Je suis le candidat du peuple\" assure Teddy Riner avant son premier meeting de campagne ce soir en Guadeloupe.",
+   "title": "DIRECT. Présidentielle 2027 : \"Je suis le candidat du peuple\" assure Teddy Riner avant son premier meeting de campagne ce soir en Guadeloupe",
+   "url": "https://www.ladepeche.fr/2026/12/26/direct-presidentielle-2027-je-suis-le-candidat-du-peuple-assure-teddy-riner-avant-son-premier-meeting-de-campagne-ce-soir-en-guadeloupe-13718878.php",
+   "source": "La Dépêche"
   },
   {
    "candidate_id": "riner",
    "date": "2026-12-26",
    "city": null,
-   "text": "Teddy Riner, candidature à l'élection présidentielle, a annoncé qu'il tiendrait ce samedi son premier meeting de campagne en Guadeloupe.",
-   "title": "Présidentielle 2027 : Teddy Riner organise son premier meeting à la maison",
-   "url": "https://mesinfos.fr/guadeloupe/presidentielle-2027-teddy-riner-organise-son-premier-meeting-a-la-maison-346017.html",
-   "source": "mesinfos"
+   "text": "Présidentielle 2027: Teddy Riner organise son premier meeting de campagne en Guadeloupe ce samedi.",
+   "title": "Présidentielle 2027: Teddy Riner organise son premier meeting de campagne en Guadeloupe ce samedi",
+   "url": "https://actu.orange.fr/videos/politique/presidentielle-2027-teddy-riner-organise-son-premier-meeting-de-campagne-en-guadeloupe-ce-samedi-CNT000002ujcRq.html",
+   "source": "Actualités – Orange"
   },
   {
    "candidate_id": "riner",
    "date": "2026-12-26",
    "city": null,
-   "text": "Candidat à l’élection présidentielle de 2027, Teddy Riner sera de retour en Guadeloupe ce samedi 26 décembre 2026 pour y tenir son premier ...",
-   "title": "Présidentielle 2027 : Teddy Riner choisit la Guadeloupe pour son premier meeting de campagne",
-   "url": "https://www.zayactu.org/guadeloupe/presidentielle-2027-teddy-riner-choisit-la-guadeloupe-pour-son-premier-meeting-de-campagne",
-   "source": "zayactu"
-  },
-  {
-   "candidate_id": "riner",
-   "date": "2026-12-26",
-   "city": null,
-   "text": "Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne samedi en Guadeloupe, malgré une candidature en difficulté.",
-   "title": "Présidentielle 2027 : Teddy Riner tiendra son premier meeting de campagne samedi en Guadeloupe, malgré une candidature en difficulté",
-   "url": "https://www.nicematin.com/societe/presidentielle-2027-teddy-riner-tiendra-son-premier-meeting-de-campagne-samedi-en-guadeloupe-malgre-une-candidature-en-difficulte-10780255",
-   "source": "Nice-Matin"
-  },
-  {
-   "candidate_id": "riner",
-   "date": "2026-12-26",
-   "city": null,
-   "text": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle.",
-   "title": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle",
-   "url": "https://www.franceinfo.fr/elections/teddy-riner-organise-son-premier-meeting-de-campagne-pour-la-presidentielle-en-guadeloupe-samedi_8342714.html",
-   "source": "France Info"
-  },
-  {
-   "candidate_id": "riner",
-   "date": "2026-12-26",
-   "city": null,
-   "text": "Présidentielle 2027 : Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi.",
-   "title": "Présidentielle 2027 : Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi",
-   "url": "https://www.sudouest.fr/sport/judo/teddy-riner/presidentielle-2027-teddy-riner-organise-son-premier-meeting-de-campagne-en-guadeloupe-samedi-32024183.php",
-   "source": "Sud Ouest"
-  },
-  {
-   "candidate_id": "riner",
-   "date": "2026-12-26",
-   "city": null,
-   "text": "Présidentielle 2027 : «Accueillons l’enfant du pays», Teddy Riner organise son premier meeting en Guadeloupe samedi.",
-   "title": "Présidentielle 2027 : «Accueillons l’enfant du pays», Teddy Riner organise son premier meeting en Guadeloupe samedi",
-   "url": "https://www.lefigaro.fr/elections/presidentielles/presidentielle-2027-accueillons-l-enfant-du-pays-teddy-riner-organise-son-premier-meeting-en-guadeloupe-samedi-20261224",
-   "source": "Le Figaro"
-  },
-  {
-   "candidate_id": "riner",
-   "date": "2026-12-26",
-   "city": null,
-   "text": "Teddy Riner l’organise le samedi 26 décembre sur son archipel d’origine.",
-   "title": "Présidentielle 2027 : Teddy Riner va organiser son premier meeting de campagne en Guadeloupe",
-   "url": "https://www.lamontagne.fr/france-monde/actualites/presidentielles-2027-teddy-riner-va-organiser-son-premier-meeting-de-campagne-en-guadeloupe_15117376/",
-   "source": "La Montagne"
-  },
-  {
-   "candidate_id": "riner",
-   "date": "2026-12-26",
-   "city": null,
-   "text": "Teddy Riner en Guadeloupe dès ce samedi 26 décembre pour son premier meeting présidentiel.",
-   "title": "Teddy Riner en Guadeloupe dès ce samedi 26 décembre pour son premier meeting présidentiel",
-   "url": "https://rci.fm/deuxiles/infos/Politique/Teddy-Riner-en-Guadeloupe-des-ce-samedi-26-decembre-pour-son-premier-meeting",
-   "source": "RCI"
+   "text": "Teddy Riner en Guadeloupe pour son premier meeting de campagne, ce samedi.",
+   "title": "Teddy Riner en Guadeloupe pour son premier meeting de campagne, ce samedi",
+   "url": "https://www.letelegramme.fr/france/teddy-riner-en-guadeloupe-pour-son-premier-meeting-de-campagne-ce-samedi-7186118.php",
+   "source": "Le Télégramme"
   },
   {
    "candidate_id": "riner",
@@ -131,6 +86,15 @@
    "candidate_id": "riner",
    "date": "2026-12-26",
    "city": null,
+   "text": "Présidentielle 2027: Teddy Riner organise son premier meeting de campagne en Guadeloupe ce samedi.",
+   "title": "Présidentielle 2027: Teddy Riner organise son premier meeting de campagne en Guadeloupe ce samedi",
+   "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNZHZNYUZQQmVaMjduNkloRWpRQWE2djhSc1pqTzdOR19STE0ydGlPbW1yNFVzaU9jV0JEOWZuek5hODJjbDNKSDNlX0tYV0IyZWZyTWNCTGdRdjh2dnBZTVNzNk1GNGFBQXJFWHBYUDNNYWd5ZEVPN2gxdk9vcHd3NENvbkhSdE9oTXpKN21adkU1WjVUZ0Y2RmtERWdpUXhPa3JhcldCSUVGM0hiNUtfUnpzekt0c3F4TkVrWVQ2b2hQNXNuc2dYcXRRa0FSY2J3Tzk0d3UwWHNXSE9NZ0xWOElHc0poY1lfOU1B?oc=5",
+   "source": "BFM"
+  },
+  {
+   "candidate_id": "riner",
+   "date": "2026-12-26",
+   "city": null,
    "text": "2027 : Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi.",
    "title": "2027 : Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi",
    "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNm1sTl9semcxbFo1Um8yMlRXN1lWbXZHSnU1em15MHdiZHNTSl9zOWV2anEwYVljRnFWejdXc0pwNERvamJlZW1QUUdfS0hSXzlkX0pybTYzeDF2R1h2X1UzTGdZMDdpYXJiWnNDQW1xRkFIQXpUWXVDWWU4YVRFY0NlYVJMQlIwVnFNVDhmbzFmU1NxMmlFdGVNOVREQ216Q1h0QTdVcVZONmVRWmhfdG1TUG1lU1gxMlJB?oc=5",
@@ -149,6 +113,15 @@
    "candidate_id": "riner",
    "date": "2026-12-26",
    "city": null,
+   "text": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle.",
+   "title": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle",
+   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUzZYdFRmdEFaaXdfenhLQ2ZhVUgyTWc0VThJMVBKLUl3LWZSRW9odDlldUFQbzQ1MjNzWm1tUkpFUFlEczd2OUljdE5rWDBWdVJack1lTmxQdWpTczRYM21jdHlza1EyMjRrTURER0VQSkl6OFh0ZW8tWm14U2w3MnE5WGJ2Nm13YndsbldGLWk1VTFEVEJuNFhHZnFjbTdxakpyZDFQVU1hcVRHalZSdlZCd05LZWw3NXJPdk0ySk9VbGRUZzhpRkdkUjh1UFV1clVpWThJaTNCQktSTEE?oc=5",
+   "source": "franceinfo"
+  },
+  {
+   "candidate_id": "riner",
+   "date": "2026-12-26",
+   "city": null,
    "text": "Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi.",
    "title": "Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi",
    "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTmFSZU04YzJnSERyTU9nbWdjR2NHdWVTeTVXYjg2MDRzd0RZRHRlQzlrQU9YZmdVVmk5bm02cUIzUjJJY0tRdmNiclJoTWFnTElBVnFZRUpqNFRRcG5iX3lhOUh2LWFSOVg2OEVOVWUwcHdMVU93WTVPYkVCQnZhLUd0SGZzcnFraWk0OEhFSkRqRVV0aTdheWFzUUN3d2xSM29qYlFQcG5MTG0wTEVLcTVqMHhERlRiQU1ocG9fUmRUaVY1QlZnMFA3RExLQQ?oc=5",
@@ -158,10 +131,19 @@
    "candidate_id": "riner",
    "date": "2026-12-26",
    "city": null,
-   "text": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle.",
-   "title": "Teddy Riner organisera samedi en Guadeloupe son premier meeting de campagne pour la présidentielle",
-   "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUzZYdFRmdEFaaXdfenhLQ2ZhVUgyTWc0VThJMVBKLUl3LWZSRW9odDlldUFQbzQ1MjNzWm1tUkpFUFlEczd2OUljdE5rWDBWdVJack1lTmxQdWpTczRYM21jdHlza1EyMjRrTURER0VQSkl6OFh0ZW8tWm14U2w3MnE5WGJ2Nm13YndsbldGLWk1VTFEVEJuNFhHZnFjbTdxakpyZDFQVU1hcVRHalZSdlZCd05LZWw3NXJPdk0ySk9VbGRUZzhpRkdkUjh1UFV1clVpWThJaTNCQktSTEE?oc=5",
-   "source": "franceinfo"
+   "text": "Présidentielle 2027 : Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi.",
+   "title": "Présidentielle 2027 : Teddy Riner organise son premier meeting de campagne en Guadeloupe samedi",
+   "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxPQVVyUVNfdkNNR0oyVzZ1SndINUtPMUh2SE1WMDdkM0M5eEZYOEdTUS1nYmNQOV84T2ZuU1lsd1pUZE5JSVdCQmxzMEJDY2NsbTZmbE9DalUwWmN1c2FiMFdKemZmQndrcUlQNnBtMy1Vc0ZHeWFPTFhjMk9GV2o1Vmxtekc3bUMtX0wxUWVyUU9zdFNyVWcwOGVxR0hKSDZ1VUhxMk91NXpUcHNSa2dfZTA0WmxqRUx0TmdwejlKVm5pTFdyRFFuTk5Udm5oc3ZMSW5DSkFuZFVjVnVzRjY2aGZCdlpQNXJk?oc=5",
+   "source": "Sud Ouest"
+  },
+  {
+   "candidate_id": "riner",
+   "date": "2026-12-26",
+   "city": null,
+   "text": "Teddy Riner en Guadeloupe pour son premier meeting de campagne, ce samedi.",
+   "title": "Teddy Riner en Guadeloupe pour son premier meeting de campagne, ce samedi",
+   "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQTERyTU5UYjBBSmkxSUVETUtfOTFONWxQdW1nQmQ2U3dwcGdzSkpsempLYjZIcU5CVkZ1cVp6OFAyZGZENlpUY2M1bGVXYk84bmVycmlpVjZ1WGNFcXc1SC01cGZQWFV6SUg3LV9RUHNMS0J0N1dIdjUyalpicm5DeEVPZ2w2ZFZ4VHNrNTdpSDlQUWdldDZTakQxQWRfZnp4dlhKTVEzbjh0cTY1M0E2V0lnY05XYzJtdl9V?oc=5",
+   "source": "Le Télégramme"
   },
   {
    "candidate_id": "riner",
@@ -180,6 +162,15 @@
    "title": "Teddy Riner en Guadeloupe dès ce samedi 26 décembre pour son premier meeting présidentiel",
    "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSDVOMzN3WWZaOGN0eE1ieEJwU2hXMzJBMkZqU3M0eG9Nb1cxQ1ctbm1uQnFSMmFlRURnbll5Rl92dEFHT0MwZTNHYVoyWU5LSEEyY0hGelJzRjlaa19HS004T0YxNktRdHVnc2tJamJfWnN4Yi1meENCUzFzVkVEVy11OTZrYm9UTGZRT0lfdHBQM0hBcG8waWZCd091eUJuNTB6SkZ1YXFmUG5wLTdyS1VaaDFpN3c?oc=5",
    "source": "RCI"
+  },
+  {
+   "candidate_id": "riner",
+   "date": "2026-12-26",
+   "city": null,
+   "text": "Présidentielle 2027 : 'Je suis le candidat du peuple' assure Teddy Riner avant son premier meeting de campagne ce soir en Guadeloupe.",
+   "title": "DIRECT. Présidentielle 2027 : 'Je suis le candidat du peuple' assure Teddy Riner avant son premier meeting de campagne ce soir en Guadeloupe",
+   "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxORGR2c0xHVXM5WlZzbC1JSVgtWjlqWjJRbUN2QmdGN2VZcXFRUWpTd05WYkRBaDBvOTBVSW9lS1dIWTNmSTBaX09zOWFTYVl6VlhWN1lsR1NnZHV6bVdaWFhTbXZjYXNJaVE2LTZqN1U3RVIwLXAwOXRUNnZYQVB4VWVya0pFbG5BU2I0c1VyY3cwYzg?oc=5",
+   "source": "Head Topics"
   }
  ]
 }
