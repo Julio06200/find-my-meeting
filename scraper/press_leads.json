@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-27",
+ "generated": "2026-12-28",
  "leads": [
   {
    "candidate_id": "le-pen",
@@ -11,13 +11,22 @@
    "source": "Zinfos974"
   },
   {
-   "candidate_id": "le-pen",
-   "date": "2027-03-04",
+   "candidate_id": "lisnard",
+   "date": "2027-04-25",
    "city": null,
-   "text": "Marine Le Pen en cassation le 4 mars, le casse-tête de la présidentielle reste entier.",
-   "title": "Marine Le Pen en cassation le 4 mars, le casse-tête de la présidentielle reste entier",
-   "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOWjJVdjVabkJCNjRpVkRHcVV3dmZWaFJFRmsyM3dDclhOLWxkSzZfakwxNmZuZnEyeERWdUo2dzhCNkhOVnVmNUs2UXVTaVFRWURFOTkzWFhEUnZDUVdyMGdwQzR3VFJSOFAtRzR1TS0xRWJhQWN2azYxcnhseWc0WlZrcHl4NzlRc3VEVVlLbEE0WC1ONzdJWG1n?oc=5",
-   "source": "Politique Matin"
+   "text": "David Lisnard a détaillé ce lundi quelques-unes de ses méthodes pour gouverner la France en cas de victoire le 25 avril prochain.",
+   "title": "Présidentielle 2027 : septennat, ordonnances... Comment David Lisnard compte gouverner la France",
+   "url": "https://www.cnews.fr/france/2026-12-28/presidentielle-2027-septennat-ordonnances-comment-david-lisnard-compte-gouverner",
+   "source": "CNEWS"
+  },
+  {
+   "candidate_id": "melenchon",
+   "date": "2027-01-02",
+   "city": null,
+   "text": "Le candidat insoumis à la présidentielle s’en est pris samedi soir à «l’Empire criminel de Trump», tandis que le Parti communiste français a appelé le gouvernement à sortir de son silence.",
+   "title": "Cuba : Jean-Luc Mélenchon accuse les États-Unis de préparer une «invasion violente et destructrice» de l’île",
+   "url": "https://www.lefigaro.fr/politique/cuba-jean-luc-melenchon-accuse-les-etats-unis-de-preparer-une-invasion-violente-et-destructrice-de-l-ile-20261227",
+   "source": "Le Figaro"
   },
   {
    "candidate_id": "melenchon",
@@ -38,40 +47,40 @@
    "source": "Sud Ouest"
   },
   {
-   "candidate_id": "polony",
-   "date": "2026-12-27",
+   "candidate_id": "riner",
+   "date": "2026-12-28",
    "city": null,
-   "text": "La candidate à la présidentielle Natacha Polony a revendiqué dimanche avoir recueilli 324 promesses de parrainages d'élus.",
-   "title": "Natacha Polony dit avoir obtenu \"324 parrainages\" en vue du premier tour de la présidentielle",
-   "url": "https://fr.news.yahoo.com/natacha-polony-dit-avoir-obtenu-181858226.html",
-   "source": "Yahoo Actualités"
+   "text": "Après la Guadeloupe, Teddy Riner est en Martinique ce lundi afin notamment de défendre sa vision des territoires ultramarins.",
+   "title": "Teddy Riner : « On ne peut pas promettre aux Ultramarins et ne rien faire derrière »",
+   "url": "https://www.martinique.franceantilles.fr/actualite/politique/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104341.php",
+   "source": "France-Antilles Martinique"
+  },
+  {
+   "candidate_id": "riner",
+   "date": "2026-12-28",
+   "city": null,
+   "text": "Dans le cadre de sa campagne présidentielle, le champion olympique Teddy Riner est attendu ce matin (28 décembre) en Martinique.",
+   "title": "Le candidat à l'élection présidentielle Teddy Riner en Martinique ce jour",
+   "url": "https://rci.fm/martinique/infos/Politique/Le-candidat-lelection-presidentielle-Teddy-Riner-en-Martinique-ce-jour",
+   "source": "RCI"
+  },
+  {
+   "candidate_id": "riner",
+   "date": "2026-12-28",
+   "city": null,
+   "text": "Le candidat à l'élection présidentielle Teddy Riner en Martinique ce jour.",
+   "title": "Le candidat à l'élection présidentielle Teddy Riner en Martinique ce jour",
+   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGJVNzBqai1Pc21OWEd1bUxRUzF1Ul8tQThGYm12TkZNNEl1WnRtVVoybVV5UmlNaG5JQVRPQlRIU2VvWGw1YVhaZFFIYXIzZ19QVzdPVlg1UkdSVTdZM1U0NWhKZmp4cVVUdDV3LU8za00zVks2LU54UEItUGJUc19VTVRPZmZmSXowbl9NVTZFRnB1MFBJTnhhNjVRblZpcGZPNnd2YVpfR2F3MWUyMjBn?oc=5",
+   "source": "RCI"
   },
   {
    "candidate_id": "riner",
    "date": "2027-01-02",
    "city": null,
-   "text": "Accueilli en enfant du pays samedi en Guadeloupe pour son premier meeting, Teddy Riner a répliqué aux critiques sur ses débuts de campagne difficiles, plaidant pour « une France qui n’oublie aucun de ...",
-   "title": "« Je veux une France qui n’oublie aucun de ses territoires » : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
-   "url": "https://www.challenges.fr/politique/je-veux-une-france-qui-noublie-aucun-de-ses-territoires-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting_647797",
-   "source": "Challenges"
-  },
-  {
-   "candidate_id": "riner",
-   "date": "2027-01-02",
-   "city": null,
-   "text": "[VIDÉO] Teddy Riner est arrivé samedi en Guadeloupe, sa terre natale, pour le premier meeting d'une campagne marquée par des débuts difficiles et de nombreuses critiques.",
-   "title": "Présidentielle 2027 : Teddy Riner en Guadeloupe, son archipel d'origine, pour tenter de relancer sa campagne",
-   "url": "https://www.tf1info.fr/politique/elections/presidentielle/election-presidentielle-2027-teddy-riner-en-guadeloupe-son-archipel-d-origine-pour-tenter-de-relancer-sa-campagne-2485023.html",
-   "source": "TF1 INFO"
-  },
-  {
-   "candidate_id": "villepin",
-   "date": "2026-12-27",
-   "city": null,
-   "text": "Dans les colonnes de La Tribune dimanche ce 27 décembre, 120 personnalités politiques et membres de la société civile ont signé un texte de soutien à Dominique de Villepin pour l'élection présidentiel ...",
-   "title": "\"Le seul à pouvoir incarner une alternative\": 120 personnalités de la politique et de la société civile signent une tribune demandant \"la victoire de Dominique de Villepin ...",
-   "url": "https://www.bfmtv.com/politique/elections/presidentielle/le-seul-a-pouvoir-incarner-une-alternative-120-personnalites-de-la-politique-et-de-la-societe-civile-signent-une-tribune-demandant-la-victoire-de-dominique-de-villepin-en-2027_AN-202612270086.html",
-   "source": "BFMTV"
+   "text": "En difficulté depuis le lancement de sa campagne, Teddy Riner est arrivé en Guadeloupe ce samedi.",
+   "title": "Présidentielle 2027 : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
+   "url": "https://www.europe1.fr/politique/presidentielle-2027-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-1264285",
+   "source": "Europe 1"
   }
  ]
 }
