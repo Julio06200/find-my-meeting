@@ -1,6 +1,33 @@
 {
- "generated": "2026-12-28",
+ "generated": "2026-12-29",
  "leads": [
+  {
+   "candidate_id": "glucksmann",
+   "date": "2027-03-05",
+   "city": null,
+   "text": "Elle est désormais fixée au 5 mars 2027.",
+   "title": "L'équipe de campagne de Raphaël Glucksmann annonce avoir \"enregistré 1 000 intentions de parrainage\" en vue de la présidentielle",
+   "url": "https://www.franceinfo.fr/elections/presidentielle/candidats/l-equipe-de-campagne-de-raphael-glucksmann-annonce-avoir-enregistre-1-000-intentions-de-parrainage-en-vue-de-la-presidentielle_8348381.html",
+   "source": "France Info"
+  },
+  {
+   "candidate_id": "le-pen",
+   "date": "2027-03-04",
+   "city": null,
+   "text": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars 2027.",
+   "title": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars 2027",
+   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMUVtNkRvdVB5ZTNGYmt0WndpQXJJeGdaMTY0VFdMQlRYMnhjZEh6bFkxTnc5aUxxS2VxRGc2dlQ0NmxDMW9oZDhrc1VFZllmZWdXVDlwd3RSUUMwTVJ0WjdHWDNEYTdwMHNTM2k4Yk96V1g5X0xaSHZlM25OdzZCRVRfdW9WWmV5ZldQb1RaYU5OeTZJdmRyRk4yRWNfQUR0VXUtZjFnLXFkWldmVk80OFZROVgyMnN3R2FGRmJZMGJFSl9NYkNJQzRJSkgwdHI1TWFOQlpEUjRBUURudFMwQ29rTzRaZ1NtNzVtMEg4Q3BnMFo4WXplbjlBNA?oc=5",
+   "source": "Europe 1"
+  },
+  {
+   "candidate_id": "le-pen",
+   "date": "2027-03-04",
+   "city": null,
+   "text": "Affaire des assistants du RN : la Cour de cassation rejette les questions prioritaires de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars.",
+   "title": "Affaire des assistants du RN : la Cour de cassation rejette les questions prioritaires de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars",
+   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPZ0x2LVJOR2JxaW5QdmJSaXIzRmpLdk92WVNQTzVFeWlUOEo5cE1hYlJQZHpwWlV2UjNXcWtIeTNuNkRhUE5tTHY2WS1uRUJORDJYRF94OXdneXVXa1ozOFowVTNOWm9LWjM4T05KM1FXdWVZOXZSLWh2enFMQUtvUDZKVWpQRDd0VWx1NmMtX1JvbVhUWC1scmlyMGxYWXF3NlBMQjBWcDdKTUxVVG5rcTR3ZlVCY3Nqa2NfS1ZLMWNFTHhuT3RUOU5aZW9RRGR4VGM1N0o0Z0NtMTBmSWw1S29iamRKeEx5Q0kxb1hROWcwYXYzT3pZSWY2TWZ4T0RQcDJ4UW43OFRqZUJZdzZQSnI3dmZjaVR4b3RXRm5hdTRfVXdXVURN?oc=5",
+   "source": "L'Indépendant"
+  },
   {
    "candidate_id": "le-pen",
    "date": "2027-03-04",
@@ -20,24 +47,6 @@
    "source": "CNEWS"
   },
   {
-   "candidate_id": "melenchon",
-   "date": "2027-01-02",
-   "city": null,
-   "text": "Le candidat insoumis à la présidentielle s’en est pris samedi soir à «l’Empire criminel de Trump», tandis que le Parti communiste français a appelé le gouvernement à sortir de son silence.",
-   "title": "Cuba : Jean-Luc Mélenchon accuse les États-Unis de préparer une «invasion violente et destructrice» de l’île",
-   "url": "https://www.lefigaro.fr/politique/cuba-jean-luc-melenchon-accuse-les-etats-unis-de-preparer-une-invasion-violente-et-destructrice-de-l-ile-20261227",
-   "source": "Le Figaro"
-  },
-  {
-   "candidate_id": "melenchon",
-   "date": "2027-04-25",
-   "city": null,
-   "text": "Les dates de la présidentielle avancées aux 11 et 25 avril, colère de Jean-Luc Mélenchon.",
-   "title": "Les dates de la présidentielle avancées aux 11 et 25 avril, colère de Jean-Luc Mélenchon",
-   "url": "https://rmc.bfmtv.com/actualites/politique/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-colere-de-jean-luc-melenchon_AN-202612230611.html",
-   "source": "RMC"
-  },
-  {
    "candidate_id": "philippot",
    "date": "2027-01-13",
    "city": null,
@@ -48,30 +57,12 @@
   },
   {
    "candidate_id": "riner",
-   "date": "2026-12-28",
+   "date": "2026-12-29",
    "city": null,
-   "text": "Après la Guadeloupe, Teddy Riner est en Martinique ce lundi afin notamment de défendre sa vision des territoires ultramarins.",
-   "title": "Teddy Riner : « On ne peut pas promettre aux Ultramarins et ne rien faire derrière »",
-   "url": "https://www.martinique.franceantilles.fr/actualite/politique/teddy-riner-on-ne-peut-pas-promettre-aux-ultramarins-et-ne-rien-faire-derriere-1104341.php",
-   "source": "France-Antilles Martinique"
-  },
-  {
-   "candidate_id": "riner",
-   "date": "2026-12-28",
-   "city": null,
-   "text": "Dans le cadre de sa campagne présidentielle, le champion olympique Teddy Riner est attendu ce matin (28 décembre) en Martinique.",
-   "title": "Le candidat à l'élection présidentielle Teddy Riner en Martinique ce jour",
-   "url": "https://rci.fm/martinique/infos/Politique/Le-candidat-lelection-presidentielle-Teddy-Riner-en-Martinique-ce-jour",
-   "source": "RCI"
-  },
-  {
-   "candidate_id": "riner",
-   "date": "2026-12-28",
-   "city": null,
-   "text": "Le candidat à l'élection présidentielle Teddy Riner en Martinique ce jour.",
-   "title": "Le candidat à l'élection présidentielle Teddy Riner en Martinique ce jour",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPOGJVNzBqai1Pc21OWEd1bUxRUzF1Ul8tQThGYm12TkZNNEl1WnRtVVoybVV5UmlNaG5JQVRPQlRIU2VvWGw1YVhaZFFIYXIzZ19QVzdPVlg1UkdSVTdZM1U0NWhKZmp4cVVUdDV3LU8za00zVks2LU54UEItUGJUc19VTVRPZmZmSXowbl9NVTZFRnB1MFBJTnhhNjVRblZpcGZPNnd2YVpfR2F3MWUyMjBn?oc=5",
-   "source": "RCI"
+   "text": "Teddy Riner arrive ce mardi matin en Guyane.",
+   "title": "Teddy Riner arrive ce mardi matin en Guyane",
+   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS1lFenFnajhfbjVOMnpzemtTYTkwN2FLWGxHbzRFUWZkOHpkZmpqUVFncUVWV0JEY2V5Y3FSajAzUGFPOEc1VEJfdmJYWXUyRWJBbERPMGlydzZPeGxwVzVVa2R2M1JqTjhPM2hvVGRlVC1GdzZaek1ySDQ4NUxKSGwwS0ljelVVX2dEWmFTLWN4UDZ5VHNyU2RqdHpodw?oc=5",
+   "source": "franceguyane.fr"
   },
   {
    "candidate_id": "riner",
