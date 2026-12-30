@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-29",
+ "generated": "2026-12-30",
  "leads": [
   {
    "candidate_id": "glucksmann",
@@ -12,21 +12,12 @@
   },
   {
    "candidate_id": "le-pen",
-   "date": "2027-03-04",
+   "date": "2027-01-11",
    "city": null,
-   "text": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars 2027.",
-   "title": "La Cour de cassation rejette la question prioritaire de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars 2027",
-   "url": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQMUVtNkRvdVB5ZTNGYmt0WndpQXJJeGdaMTY0VFdMQlRYMnhjZEh6bFkxTnc5aUxxS2VxRGc2dlQ0NmxDMW9oZDhrc1VFZllmZWdXVDlwd3RSUUMwTVJ0WjdHWDNEYTdwMHNTM2k4Yk96V1g5X0xaSHZlM25OdzZCRVRfdW9WWmV5ZldQb1RaYU5OeTZJdmRyRk4yRWNfQUR0VXUtZjFnLXFkWldmVk80OFZROVgyMnN3R2FGRmJZMGJFSl9NYkNJQzRJSkgwdHI1TWFOQlpEUjRBUURudFMwQ29rTzRaZ1NtNzVtMEg4Q3BnMFo4WXplbjlBNA?oc=5",
-   "source": "Europe 1"
-  },
-  {
-   "candidate_id": "le-pen",
-   "date": "2027-03-04",
-   "city": null,
-   "text": "Affaire des assistants du RN : la Cour de cassation rejette les questions prioritaires de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars.",
-   "title": "Affaire des assistants du RN : la Cour de cassation rejette les questions prioritaires de constitutionnalité de Marine Le Pen, son pourvoi examiné le 4 mars",
-   "url": "https://news.google.com/rss/articles/CBMipwJBVV95cUxPZ0x2LVJOR2JxaW5QdmJSaXIzRmpLdk92WVNQTzVFeWlUOEo5cE1hYlJQZHpwWlV2UjNXcWtIeTNuNkRhUE5tTHY2WS1uRUJORDJYRF94OXdneXVXa1ozOFowVTNOWm9LWjM4T05KM1FXdWVZOXZSLWh2enFMQUtvUDZKVWpQRDd0VWx1NmMtX1JvbVhUWC1scmlyMGxYWXF3NlBMQjBWcDdKTUxVVG5rcTR3ZlVCY3Nqa2NfS1ZLMWNFTHhuT3RUOU5aZW9RRGR4VGM1N0o0Z0NtMTBmSWw1S29iamRKeEx5Q0kxb1hROWcwYXYzT3pZSWY2TWZ4T0RQcDJ4UW43OFRqZUJZdzZQSnI3dmZjaVR4b3RXRm5hdTRfVXdXVURN?oc=5",
-   "source": "L'Indépendant"
+   "text": "Avant un retour annoncé autour du 11 janvier, Marine Le Pen observe une diète médiatique en cette fin d'année.",
+   "title": "Présidentielle 2027: pour Marine Le Pen, une nouvelle année entre justice et campagne électorale",
+   "url": "https://www.rfi.fr/fr/france/20261229-pr%C3%A9sidentielle-2027-pour-marine-le-pen-une-nouvelle-ann%C3%A9e-entre-justice-et-campagne-%C3%A9lectorale",
+   "source": "Radio France Internationale"
   },
   {
    "candidate_id": "le-pen",
@@ -47,6 +38,15 @@
    "source": "CNEWS"
   },
   {
+   "candidate_id": "melenchon",
+   "date": "2027-01-02",
+   "city": null,
+   "text": "Le candidat insoumis à la présidentielle s’en est pris samedi soir à «l’Empire criminel de Trump», tandis que le Parti communiste français a appelé le gouvernement à sortir de son silence.",
+   "title": "Cuba : Jean-Luc Mélenchon accuse les États-Unis de préparer une «invasion violente et destructrice» de l’île",
+   "url": "https://www.lefigaro.fr/politique/cuba-jean-luc-melenchon-accuse-les-etats-unis-de-preparer-une-invasion-violente-et-destructrice-de-l-ile-20261227",
+   "source": "Le Figaro"
+  },
+  {
    "candidate_id": "philippot",
    "date": "2027-01-13",
    "city": null,
@@ -56,22 +56,22 @@
    "source": "Sud Ouest"
   },
   {
-   "candidate_id": "riner",
-   "date": "2026-12-29",
+   "candidate_id": "roussel",
+   "date": "2026-12-30",
    "city": null,
-   "text": "Teddy Riner arrive ce mardi matin en Guyane.",
-   "title": "Teddy Riner arrive ce mardi matin en Guyane",
-   "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQS1lFenFnajhfbjVOMnpzemtTYTkwN2FLWGxHbzRFUWZkOHpkZmpqUVFncUVWV0JEY2V5Y3FSajAzUGFPOEc1VEJfdmJYWXUyRWJBbERPMGlydzZPeGxwVzVVa2R2M1JqTjhPM2hvVGRlVC1GdzZaek1ySDQ4NUxKSGwwS0ljelVVX2dEWmFTLWN4UDZ5VHNyU2RqdHpodw?oc=5",
-   "source": "franceguyane.fr"
+   "text": "Découvrez L'éditorial de Fabien Gay « Fabien Roussel, secrétaire national du PCF: « Pour Cuba, la France peut et doit agir concrètement » » dans l'Humanité du 30 décembre 2026 ...",
+   "title": "Fabien Roussel, secrétaire national du PCF: « Pour Cuba, la France peut et doit agir concrètement »",
+   "url": "https://www.humanite.fr/en-debat/cuba/fabien-roussel-directeur-de-lhumanite-pour-cuba-la-france-peut-et-doit-agir-concretement",
+   "source": "L'Humanité"
   },
   {
-   "candidate_id": "riner",
-   "date": "2027-01-02",
+   "candidate_id": "villepin",
+   "date": "2027-05-29",
    "city": null,
-   "text": "En difficulté depuis le lancement de sa campagne, Teddy Riner est arrivé en Guadeloupe ce samedi.",
-   "title": "Présidentielle 2027 : en Guadeloupe, Teddy Riner défend sa candidature lors de son premier meeting",
-   "url": "https://www.europe1.fr/politique/presidentielle-2027-en-guadeloupe-teddy-riner-defend-sa-candidature-lors-de-son-premier-meeting-1264285",
-   "source": "Europe 1"
+   "text": "Présidentielle 2027 : 120 personnalités, dont 29 maires, publient une tribune en soutien à Dominique de Villepin.",
+   "title": "Présidentielle 2027 : 120 personnalités, dont 29 maires, publient une tribune en soutien à Dominique de Villepin",
+   "url": "https://www.20minutes.fr/politique/4272206-20261227-presidentielle-2027-120-personnalites-dont-29-maires-publient-tribune-soutien-dominique-villepin",
+   "source": "20 Minutes"
   }
  ]
 }
