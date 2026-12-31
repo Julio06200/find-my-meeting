@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-30",
+ "generated": "2026-12-31",
  "leads": [
   {
    "candidate_id": "glucksmann",
@@ -20,15 +20,6 @@
    "source": "Radio France Internationale"
   },
   {
-   "candidate_id": "le-pen",
-   "date": "2027-03-04",
-   "city": null,
-   "text": "Marine Le Pen : les recours constitutionnels écartés, rendez-vous en cassation le 4 mars.",
-   "title": "Marine Le Pen : les recours constitutionnels écartés, rendez-vous en cassation le 4 mars",
-   "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQS1NNQlMzdndsMXotdDU4QlhkRWVkMzdyQTBXSVRpLWxjY1RVcW4xU1F5ZVN1LUxnREotX2hsaExoRTJ2SXhEZlZPRUtCRTV2QmhlN1FDSHVHTXhWUFd0N2dLaXJDOVM3aV9BRHB4SExLS0hjaW16dW9iWjhxQ2o5Skk0cXpKN0IzZGcyQkpVOEhVbXpfbFljRWtOLWJVdGZQeXpRdUp6Yk93NFlRVnRHRHZn?oc=5",
-   "source": "Zinfos974"
-  },
-  {
    "candidate_id": "lisnard",
    "date": "2027-04-25",
    "city": null,
@@ -47,6 +38,15 @@
    "source": "Le Figaro"
   },
   {
+   "candidate_id": "melenchon",
+   "date": "2027-04-25",
+   "city": null,
+   "text": "Les dates de la présidentielle avancées aux 11 et 25 avril, colère de Jean-Luc Mélenchon.",
+   "title": "Les dates de la présidentielle avancées aux 11 et 25 avril, colère de Jean-Luc Mélenchon",
+   "url": "https://rmc.bfmtv.com/actualites/politique/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-colere-de-jean-luc-melenchon_AN-202612230611.html",
+   "source": "RMC"
+  },
+  {
    "candidate_id": "philippot",
    "date": "2027-01-13",
    "city": null,
@@ -56,13 +56,13 @@
    "source": "Sud Ouest"
   },
   {
-   "candidate_id": "roussel",
-   "date": "2026-12-30",
+   "candidate_id": "riner",
+   "date": "2026-12-31",
    "city": null,
-   "text": "Découvrez L'éditorial de Fabien Gay « Fabien Roussel, secrétaire national du PCF: « Pour Cuba, la France peut et doit agir concrètement » » dans l'Humanité du 30 décembre 2026 ...",
-   "title": "Fabien Roussel, secrétaire national du PCF: « Pour Cuba, la France peut et doit agir concrètement »",
-   "url": "https://www.humanite.fr/en-debat/cuba/fabien-roussel-directeur-de-lhumanite-pour-cuba-la-france-peut-et-doit-agir-concretement",
-   "source": "L'Humanité"
+   "text": "Après cinq jours de campagne outre-mer, Teddy Riner retrouve Paris ce 31 décembre 2026.",
+   "title": "Teddy Riner à l'assaut de l'Élysée et « plus déterminé que jamais » : après les Antilles, le champion prépare sa « métamorphose » à Paris",
+   "url": "https://www.msn.com/fr-be/actualite/other/teddy-riner-%C3%A0-lassaut-de-l%C3%A9lys%C3%A9e-et-plus-d%C3%A9termin%C3%A9-que-jamais-apr%C3%A8s-les-antilles-le-champion-pr%C3%A9pare-sa-m%C3%A9tamorphose-%C3%A0-paris/ar-AA2kGsda",
+   "source": "Melty via MSN"
   },
   {
    "candidate_id": "villepin",
