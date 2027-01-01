@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31",
+ "generated": "2027-01-01",
  "leads": [
   {
    "candidate_id": "glucksmann",
@@ -20,15 +20,6 @@
    "source": "Radio France Internationale"
   },
   {
-   "candidate_id": "lisnard",
-   "date": "2027-04-25",
-   "city": null,
-   "text": "David Lisnard a détaillé ce lundi quelques-unes de ses méthodes pour gouverner la France en cas de victoire le 25 avril prochain.",
-   "title": "Présidentielle 2027 : septennat, ordonnances... Comment David Lisnard compte gouverner la France",
-   "url": "https://www.cnews.fr/france/2026-12-28/presidentielle-2027-septennat-ordonnances-comment-david-lisnard-compte-gouverner",
-   "source": "CNEWS"
-  },
-  {
    "candidate_id": "melenchon",
    "date": "2027-01-02",
    "city": null,
@@ -36,15 +27,6 @@
    "title": "Cuba : Jean-Luc Mélenchon accuse les États-Unis de préparer une «invasion violente et destructrice» de l’île",
    "url": "https://www.lefigaro.fr/politique/cuba-jean-luc-melenchon-accuse-les-etats-unis-de-preparer-une-invasion-violente-et-destructrice-de-l-ile-20261227",
    "source": "Le Figaro"
-  },
-  {
-   "candidate_id": "melenchon",
-   "date": "2027-04-25",
-   "city": null,
-   "text": "Les dates de la présidentielle avancées aux 11 et 25 avril, colère de Jean-Luc Mélenchon.",
-   "title": "Les dates de la présidentielle avancées aux 11 et 25 avril, colère de Jean-Luc Mélenchon",
-   "url": "https://rmc.bfmtv.com/actualites/politique/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-colere-de-jean-luc-melenchon_AN-202612230611.html",
-   "source": "RMC"
   },
   {
    "candidate_id": "philippot",
@@ -56,13 +38,13 @@
    "source": "Sud Ouest"
   },
   {
-   "candidate_id": "riner",
-   "date": "2026-12-31",
+   "candidate_id": "retailleau",
+   "date": "2027-01-25",
    "city": null,
-   "text": "Après cinq jours de campagne outre-mer, Teddy Riner retrouve Paris ce 31 décembre 2026.",
-   "title": "Teddy Riner à l'assaut de l'Élysée et « plus déterminé que jamais » : après les Antilles, le champion prépare sa « métamorphose » à Paris",
-   "url": "https://www.msn.com/fr-be/actualite/other/teddy-riner-%C3%A0-lassaut-de-l%C3%A9lys%C3%A9e-et-plus-d%C3%A9termin%C3%A9-que-jamais-apr%C3%A8s-les-antilles-le-champion-pr%C3%A9pare-sa-m%C3%A9tamorphose-%C3%A0-paris/ar-AA2kGsda",
-   "source": "Melty via MSN"
+   "text": "Bruno Retailleau, président des Républicains, pourrait se retirer de la course présidentielle le 25 janvier, selon des rumeurs persistantes.",
+   "title": "Présidentielle 2027 : \"Je me suis trompé...\" Pourquoi Bruno Retailleau pourrait bientôt annoncer le retrait de sa candidature",
+   "url": "https://www.ladepeche.fr/2027/01/01/presidentielle-2027-je-me-suis-trompe-pourquoi-bruno-retailleau-pourrait-bientot-annoncer-le-retrait-de-sa-candidature-13726615.php",
+   "source": "La Dépêche"
   },
   {
    "candidate_id": "villepin",
