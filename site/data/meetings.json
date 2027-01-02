@@ -1,5 +1,5 @@
 {
- "updated_at": "2027-01-01T20:16:02+00:00",
+ "updated_at": "2027-01-02T11:31:51+00:00",
  "note": "Sources : sites de campagne, agendas des partis et presse. Vérifiez toujours auprès de l'organisateur.",
  "meetings": [
   {
@@ -225,6 +225,33 @@
    "id": "lisnard-2027-01-06-paris-1900"
   },
   {
+   "candidate_id": "philippe",
+   "title": "Rencontre et mobilisation des Jeunes Horizons Marne à Reims",
+   "type": "rencontre",
+   "date": "2027-01-08",
+   "time": "18:00",
+   "city": "Reims",
+   "venue": null,
+   "address": "Rue de la Mairie",
+   "speakers": [],
+   "with_candidate": false,
+   "access": "public",
+   "url": "https://action.edouardphilippe.fr/fr/action/e78871d0-rencontre-et-mobilisation-jeunes-horizons-marne-reims/",
+   "source": "edouardphilippe.fr",
+   "status": "a_confirmer",
+   "status_note": "Rencontre militante locale ouverte à tous, sans présence annoncée du candidat ; lieu exact non précisé sur la page officielle.",
+   "source_kind": "officiel",
+   "lat": 49.28884,
+   "lon": 4.00444,
+   "postcode": "51100",
+   "department": "Marne",
+   "region": "Grand Est",
+   "verified_at": "2027-01-02T11:31:39+00:00",
+   "first_seen": "2027-01-02T11:31:39+00:00",
+   "changes": [],
+   "id": "philippe-2027-01-08-reims-1800"
+  },
+  {
    "candidate_id": "melenchon",
    "title": "Réunion publique avec Mathilde Panot, Louis Boyard et Adel Amara",
    "date": "2027-01-08",
@@ -347,7 +374,7 @@
    "date": "2027-01-09",
    "time": null,
    "city": "Montpellier",
-   "venue": null,
+   "venue": "Sud de France Arena (Pérols)",
    "address": null,
    "speakers": [
     "Jean-Luc Mélenchon"
@@ -364,7 +391,7 @@
    "postcode": "34000",
    "department": "Hérault",
    "region": "Occitanie",
-   "verified_at": "2027-01-01T13:22:02+00:00",
+   "verified_at": "2027-01-02T11:31:39+00:00",
    "first_seen": "2026-12-29T13:15:58+00:00",
    "changes": [],
    "id": "melenchon-2027-01-09-montpellier"
@@ -908,6 +935,35 @@
    "id": "polony-2027-01-16-bordeaux"
   },
   {
+   "candidate_id": "polony",
+   "title": "Meeting de Natacha Polony à Bordeaux (doublon mal localisé)",
+   "type": "meeting",
+   "date": "2027-01-16",
+   "time": "16:00",
+   "city": "Le Palais",
+   "venue": "Palais des Congrès de Bordeaux",
+   "address": null,
+   "speakers": [
+    "Natacha Polony"
+   ],
+   "with_candidate": true,
+   "access": "inscription",
+   "url": "https://www.npolony.fr/agenda",
+   "source": "npolony.fr",
+   "source_kind": "officiel",
+   "status": "a_confirmer",
+   "status_note": "Erreur de localisation : ce meeting a lieu à Bordeaux (Palais des Congrès), pas au Palais (Morbihan). Voir la fiche de Bordeaux.",
+   "lat": 47.3404,
+   "lon": -3.16738,
+   "postcode": "56360",
+   "department": "Morbihan",
+   "region": "Bretagne",
+   "verified_at": "2027-01-02T11:31:39+00:00",
+   "first_seen": "2026-12-30T12:30:28+00:00",
+   "changes": [],
+   "id": "polony-2027-01-16-le-palais"
+  },
+  {
    "candidate_id": "melenchon",
    "title": "Réunion publique avec Manuel Bompard et Marina Mesure",
    "date": "2027-01-16",
@@ -936,35 +992,6 @@
    "first_seen": "2026-12-24T12:03:53+00:00",
    "changes": [],
    "id": "melenchon-2027-01-16-veynes-1700"
-  },
-  {
-   "candidate_id": "polony",
-   "title": "Réunion publique avec Natacha Polony à Le Palais",
-   "type": "reunion",
-   "date": "2027-01-16",
-   "time": null,
-   "city": "Le Palais",
-   "venue": "Palais des Congrès de Bordeaux",
-   "address": null,
-   "speakers": [
-    "Natacha Polony"
-   ],
-   "with_candidate": true,
-   "access": "a_verifier",
-   "url": "https://presseagence.fr/bordeaux-election-presidentielle-2027-natacha-polony-annonce-un-grand-rassemblement-au-palais-des-congres/",
-   "source": "Presse Agence",
-   "source_kind": "presse",
-   "status": "a_confirmer",
-   "status_note": "Annoncé par Presse Agence le 29/12, pas encore sur un agenda officiel. Vérifiez auprès de l'organisateur.",
-   "lat": 47.3404,
-   "lon": -3.16738,
-   "postcode": "56360",
-   "department": "Morbihan",
-   "region": "Bretagne",
-   "verified_at": "2026-12-31T12:50:55+00:00",
-   "first_seen": "2026-12-30T12:30:28+00:00",
-   "changes": [],
-   "id": "polony-2027-01-16-le-palais"
   },
   {
    "candidate_id": "melenchon",
