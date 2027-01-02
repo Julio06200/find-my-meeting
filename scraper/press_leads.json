@@ -1,6 +1,15 @@
 {
- "generated": "2027-01-01",
+ "generated": "2027-01-02",
  "leads": [
+  {
+   "candidate_id": "glucksmann",
+   "date": "2027-01-04",
+   "city": null,
+   "text": "Attendu en Estonie du 2 au 4 janvier, Raphaël Glucksmann doit prendre la parole dimanche à Narva, à la frontière russe.",
+   "title": "Présidentielle 2027 : pourquoi Raphaël Glucksmann a-t-il choisi l’Estonie pour sa rentrée politique ?",
+   "url": "https://www.cnews.fr/france/2027-01-02/presidentielle-2027-pourquoi-raphael-glucksmann-t-il-choisi-lestonie-pour-sa",
+   "source": "CNEWS"
+  },
   {
    "candidate_id": "glucksmann",
    "date": "2027-03-05",
@@ -27,6 +36,15 @@
    "title": "Cuba : Jean-Luc Mélenchon accuse les États-Unis de préparer une «invasion violente et destructrice» de l’île",
    "url": "https://www.lefigaro.fr/politique/cuba-jean-luc-melenchon-accuse-les-etats-unis-de-preparer-une-invasion-violente-et-destructrice-de-l-ile-20261227",
    "source": "Le Figaro"
+  },
+  {
+   "candidate_id": "melenchon",
+   "date": "2027-04-25",
+   "city": null,
+   "text": "Les dates de la présidentielle avancées aux 11 et 25 avril, colère de Jean-Luc Mélenchon.",
+   "title": "Les dates de la présidentielle avancées aux 11 et 25 avril, colère de Jean-Luc Mélenchon",
+   "url": "https://rmc.bfmtv.com/actualites/politique/les-dates-de-la-presidentielle-avancees-aux-11-et-25-avril-colere-de-jean-luc-melenchon_AN-202612230611.html",
+   "source": "RMC"
   },
   {
    "candidate_id": "philippot",
